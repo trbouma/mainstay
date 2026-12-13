@@ -51,9 +51,10 @@ application layer.
 
 ## Stroma
 
-The focused Nostr wire-format library beneath Acorn. Stroma handles keys, event
-encoding, signatures, NIP-44 encryption, NIP-59 gift wrapping, and bounded
-relay exchange without owning application meaning.
+The shared Nostr library for event encoding, signing, verification, encryption,
+and relay communication. Acorn uses it for wallet operations. Spurline, Etrix,
+and OakGate also use it to check signatures, including experimental ML-DSA
+and SLH-DSA profiles.
 
 [Visit Stroma](https://trbouma.github.io/stroma/)
 
@@ -83,9 +84,9 @@ their plaintext or application meaning.
 
 ## Spurline
 
-A local-first Nostr relay for durable event storage, selective synchronization,
-and future community mesh operation. Spurline keeps signed events available
-across connected and disrupted conditions.
+A local-first Nostr relay with SQLite and PostgreSQL storage. An authorized
+relay can also sign a receipt identifying the exact signed event it observed.
+Selective synchronization and community mesh operation remain design goals.
 
 [Visit Spurline](https://trbouma.github.io/spurline/)
 
@@ -119,7 +120,10 @@ An open protocol for deriving consequential state from end-verifiable evidence
 concerning exact Digital Artifacts. OpenETR keeps artifact identity, signed
 evidence, derived state, and external recognition distinct.
 
-[Visit OpenETR](https://trbouma.github.io/openetr/)
+**Etrix** is an application that uses OpenETR to inspect records and check
+witness receipts. Other applications can apply the same rules independently.
+
+[Visit OpenETR](https://trbouma.github.io/openetr/) · [Explore Etrix](https://github.com/trbouma/openetr)
 
 </article>
 
@@ -148,10 +152,9 @@ to the applicable rulebook.
 
 ## OakGate
 
-A managed entrance to Acorn-backed safeboxes. OakGate provides familiar
-Keycloak sign-in today and is building the custodial storage, recovery, and
-Go Independent path needed to let a person later assume direct responsibility
-for the same safebox.
+Managed access to Acorn wallets through familiar sign-in. OakGate supports
+payments, record checks, and point-of-sale workflows. It can verify witness
+receipts independently of the application that presented the record.
 
 [Visit OakGate](https://trbouma.github.io/oakgate/)
 
@@ -161,34 +164,14 @@ for the same safebox.
 
 ## How the pieces fit
 
-```text
-                         Mainstay
-                  unified user application
-                              |
-             +----------------+----------------+
-             |                |                |
-       Safebox Web         OakGate           Clear
-       direct access    managed access      local mint
-             |                |                |
-             +------------ Acorn -------------+
-                       portable authority
-                              |
-                        +-----+-----+
-                        |           |
-                     Stroma       Grove
-                  Nostr wire      blobs
-                        |
-                    Spurline
-                  event relay
+The default installation connects Safebox Web and its Acorn worker to local
+services. OakGate, Etrix, and OpenQR are separate applications. Lockbox is the
+proposed appliance for hosting a local deployment.
 
-                   Lockbox runs the stack locally
-
-                Mainstay <----> OpenETR
-             evidence and derived state
-                              |
-                           OpenQR
-                  scan, resolve, and inspect
-```
+For example, a clerk can check a presented document in Etrix or OakGate.
+The application looks for signed records and optional witness receipts.
+Stroma checks signatures. OpenETR rules explain what the records say about
+the document's status. The clerk applies the organization's recognition policy.
 
 Mainstay discovers available services and explains their state in plain
 language. It must keep different mints, currencies, issuers, relays, and
@@ -221,10 +204,8 @@ authorized, a product is authentic, or a record has legal or community effect.
 
 OakGate and Safebox Web offer different access and custody choices around
 Acorn. Safebox Web does not retain a user's signing key. OakGate deliberately
-takes on a managed relationship: its sign-in foundation works today, while
-Acorn integration, custodial recovery, and the Go Independent exit process are
-still under construction. Those responsibilities must be explicit rather than
-blurred into a generic login experience.
+takes on a managed relationship. Operators should explain who holds the keys
+and demonstrate recovery and departure before relying on a managed deployment.
 
 Stroma is not another application or hosted infrastructure service. It is the
 small protocol layer Acorn uses to speak Nostr without importing social-client

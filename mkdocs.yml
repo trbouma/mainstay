@@ -1,5 +1,5 @@
 site_name: Mainstay
-site_description: Move Value. Check Status. Mainstay is community infrastructure for locally governed exchange.
+site_description: Mainstay is local-first software for community continuity and cooperative independence.
 site_url: https://mainstay.safebox.dev/
 repo_url: https://github.com/trbouma/mainstay
 repo_name: trbouma/mainstay
@@ -39,7 +39,7 @@ nav:
   - Home: index.md
   - First-Time Start: getting-started.md
   - Understand Mainstay:
-      - Product Vision: product-vision.md
+      - Vision and Mandate: product-vision.md
       - Product Family: product-family.md
       - Continuity: continuity.md
       - Lockbox Appliance: lockbox.md

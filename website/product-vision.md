@@ -1,16 +1,42 @@
 ---
-title: Product Vision
-description: The product promise, principles, and direction for Mainstay.
+title: Vision and Mandate
+description: Mainstay's role in community continuity and cooperative independence.
 ---
 
-# Product Vision
+# Vision and Mandate
 
 **Move Value. Check Status.**
 
-Mainstay is community infrastructure for locally governed exchange. It gives
-individuals, organizations, and communities a dependable local place to move
-value under shared rules and check the status of records, claims, and authority
-from verifiable evidence when conditions change.
+Our vision is for individuals, organizations, and communities to keep their
+own records, administer their resources, and exchange value under their own
+authority while staying connected to the wider world.
+
+We call this **cooperative independence**. A community can work with banks,
+public agencies, and neighbours without giving any one provider the only
+copy of its records or the only way to carry out its work.
+
+## Our mandate
+
+1. **Recordkeeping.** Preserve original documents and the signed evidence
+   people need to check their status, even when applications change.
+2. **Treasury.** Support issuance, transfer, accounting, and redemption under
+   each issuer's rules. Keep currencies separate and distinguish pending
+   transfers from spendable funds.
+3. **Access.** Support direct and managed participation. Make clear who
+   holds the keys and what recovery or departure requires.
+4. **Continuity.** Help operators prepare for outages, hand over responsibilities,
+   restore services, and preserve evidence as technology changes.
+
+Consider a food bank that works with several grocers. Its treasurer sets a
+voucher budget. A participant presents a voucher at a shop. The grocer needs
+to know whether the issuer will honour it, and a successor treasurer needs
+to reconcile what was redeemed. Those are the everyday tasks Mainstay is
+designed to support. An outage makes the same questions more urgent.
+
+[Clarity of Priority](policy-briefs/clarity-of-priority.md) explains how
+community purpose and applicable obligations guide these decisions.
+
+## Locally governed exchange
 
 Exchange includes presenting, disclosing, and transferring records and
 evidence as well as moving value, rights, or goods. Local governance determines
@@ -33,14 +59,14 @@ itself establish that a physical object moved or that legal ownership changed.
 
 ## The product promise
 
-Mainstay makes sophisticated continuity infrastructure feel ordinary:
+Our goal is one familiar experience across connected, local, mobile, and
+community modes. People should see which records are available locally,
+which payments are confirmed, and which decisions must wait.
 
-- records remain available locally;
-- confirmed balance and pending value remain visibly distinct;
-- payments can be preserved when finalization is unavailable;
-- local Clear currencies can operate without Bitcoin or Lightning;
-- activity synchronizes and finalizes when services return; and
-- one application works across connected, local, mobile, and community modes.
+A local Clear mint can operate without Bitcoin or Lightning. An external mint
+may confirm or reject a pending transfer when it returns. A restored connection
+alone does not guarantee settlement or a complete history. See
+[Continuity](continuity.md) and [Project Status](project-status.md).
 
 People do not need to understand relays, proof denominations, blob storage, or
 synchronization protocols to know what is available and what to do next.
@@ -99,8 +125,8 @@ on one central host.
 ## The product model
 
 ```text
-Mainstay is the application.
-Lockbox is the appliance.
+Mainstay coordinates the software.
+Lockbox is the proposed appliance.
 Move Value. Check Status.
 ```
 
@@ -112,11 +138,9 @@ appropriate confidentiality within a community's legitimate scope.
 local-first character. **Move Value. Check Status.** states what the community
 infrastructure is fundamentally there to do.
 
-Mainstay is the primary user entry point. Lockbox is the preferred integrated
-deployment when durable local operation, appliance simplicity, and
-hardware-backed controls matter. Continuity is the shared result across keys,
-records, storage, events, and payments: the important things remain close
-enough to use.
+Today Mainstay gives operators an installer and dashboard. Safebox Web is
+the default user application. The longer-term aim is a unified entry point
+that can run on ordinary equipment or on a dedicated Lockbox.
 
 ## What Mainstay does not become
 
@@ -136,9 +160,9 @@ that state and what practical or legal effect to give it.
 
 That distinction allows the app to evolve without trapping the user. Acorn
 keys and proofs remain portable. Stroma keeps the Nostr wire boundary narrow
-and replaceable. Grove blobs remain content-addressed. Spurline events remain
-standard Nostr events. Clear currencies retain their own governance and
-ledgers.
+and replaceable. Grove blobs remain content-addressed. Spurline preserves
+the original signed events. Clear currencies retain their own governance
+and ledgers.
 
 ## Direction
 

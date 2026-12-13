@@ -1,6 +1,6 @@
 ---
 title: Mainstay
-description: Move Value. Check Status. Mainstay is community infrastructure for locally governed exchange.
+description: Move Value. Check Status. Local-first software for community continuity.
 ---
 
 <section class="mainstay-hero" markdown>
@@ -11,9 +11,9 @@ description: Move Value. Check Status. Mainstay is community infrastructure for 
 
 <p class="mainstay-tagline">Move Value. Check Status.</p>
 
-<p class="mainstay-intro">Community infrastructure for locally governed exchange where value moves under shared rules and status is grounded in verifiable evidence.</p>
+<p class="mainstay-intro">Mainstay helps communities keep records, manage shared resources, and exchange value under their own rules, even when outside services are disrupted.</p>
 
-[Explore the vision](product-vision.md){ .md-button .md-button--primary }
+[Vision and mandate](product-vision.md){ .md-button .md-button--primary }
 [Meet the product family](product-family.md){ .md-button }
 
 </section>
@@ -24,7 +24,8 @@ description: Move Value. Check Status. Mainstay is community infrastructure for 
 
 <div class="mainstay-formula" markdown>
 
-**Move value under community-defined rules. Check status from verifiable evidence.**
+**Cooperative independence** means keeping the ability to do your own work
+while choosing how to work with others.
 
 </div>
 
@@ -42,7 +43,7 @@ ownership changed.
 
 **Check Status** means using verifiable evidence to understand the current
 state of a record, claim, credential, or authority. A successful check can show
-what was signed, by whom, whether it changed, and what state follows under a
+what was signed, which key signed it, whether it changed, and what follows under a
 defined rulebook. The relevant community, institution, or relying party still
 decides whether to recognize that result and what effect it has.
 
@@ -145,8 +146,8 @@ Mainstay can use helpful hosted services in ordinary conditions. It is designed
 so the user experience can also move toward local infrastructure when a
 provider, mint, regional link, or wider network becomes unavailable.
 
-The goal is not isolation. It is practical stewardship of the records, keys,
-funds, evidence, and local services people need to continue operating.
+These four modes describe the design goal. Which services work during an
+outage depends on what was set up and kept locally beforehand.
 
 <div class="mainstay-grid mainstay-grid--four" markdown>
 
@@ -227,7 +228,7 @@ the whole system work. Each remains independently useful and replaceable.
 </a>
 <a class="family-feature" href="https://trbouma.github.io/oakgate/">
   <img src="assets/oakgate-logo.png" alt="OakGate">
-  <span><strong>OakGate</strong><small>Familiar sign-in for a managed safebox, with custody and independence features under construction.</small></span>
+  <span><strong>OakGate</strong><small>Managed wallet access, payments, and record checks at the point of sale.</small></span>
 </a>
 <a class="family-feature" href="https://trbouma.github.io/openqr/">
   <img src="assets/openqr-logo.svg" alt="OpenQR">
@@ -273,9 +274,9 @@ what remains pending, and what can be finalized later. A locally available
 Clear mint can confirm its own currency inside a community network, while
 proofs from an unavailable external mint remain pending until reconciliation.
 
-Records follow the same principle: local copies preserve continuity, signed
-events preserve evidence, and synchronization reconnects local work to the
-wider network when available.
+For records, a witness receipt can show which exact signed event a relay
+reported observing. Trust in the witness, its clock, and its authority are
+separate decisions.
 
 [Understand continuity](continuity.md){ .md-button .md-button--primary }
 

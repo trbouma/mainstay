@@ -2,11 +2,14 @@
 
 **Move Value. Check Status.**
 
-Mainstay is community infrastructure for locally governed exchange. It helps
-value move under shared rules and supports checking the status of records,
-claims, and authority from verifiable evidence. It brings Safebox Web, OakGate,
-Acorn, Stroma, Grove, Spurline, Clear, OpenETR, and OpenQR into one coherent
-product family.
+Mainstay is local-first software for community continuity. It helps people
+and organizations keep records, administer resources, and exchange value under
+their own rules while working with others. We call that **cooperative independence**.
+
+The [vision and mandate](website/product-vision.md) cover four responsibilities:
+recordkeeping, treasury, access, and continuity. Mainstay coordinates services.
+The issuer sets the terms of a voucher, the mint confirms its spend state, and
+the relying party decides what evidence to recognize.
 
 Exchange includes presenting, disclosing, and transferring records and
 evidence as well as moving value. Local governance determines what may be
@@ -16,8 +19,7 @@ Value can include credits, claims, rights, custody, and goods. Mainstay can
 coordinate and preserve evidence of transfers without claiming that a digital
 event alone moves a physical object or determines legal ownership.
 
-Mainstay is the application. Lockbox is the appliance. There's no place like
-home.
+Mainstay is the software. Lockbox is the proposed hardware appliance.
 
 ## Identity Outlives Location
 
@@ -534,9 +536,14 @@ The published site is [trbouma.github.io/mainstay](https://trbouma.github.io/mai
 
 ## Status
 
-Mainstay is currently a product vision and integration direction. The sibling
-components are being developed and proven independently before they are
-assembled into the unified application.
+Mainstay is a working, experimental deployment with an installer, recovery
+tools, and a service dashboard. The default stack includes Safebox Web, its
+Acorn worker, Spurline, Grove, Clear, and the Clear operator.
+
+Separate deployments have demonstrated Spurline issuing post-quantum witness
+receipts and Etrix and OakGate verifying them. These capabilities are not
+enabled by default in this bundle. See [Project Status](website/project-status.md)
+for the distinction between the installer, sibling projects, and planned work.
 
 ## License
 

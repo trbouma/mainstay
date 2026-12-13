@@ -45,6 +45,25 @@ synonym for it. A reachable service may be unhealthy or unable to complete a
 request, while a service can remain available through another eligible route
 when one path is interrupted.
 
+## Five dimensions of continuity
+
+For a food bank and its participating grocers, continuity means answering
+five practical questions:
+
+- **Operational:** If the internet fails, can the shop still reach the local
+  mint and retrieve the records it needs?
+- **Financial:** Which vouchers have been redeemed, which payments are pending,
+  and who can settle them?
+- **Evidentiary:** Can the next reviewer check the original signed record
+  and any witness receipt without relying on the original app?
+- **Institutional:** When the treasurer changes, who can authorize the next
+  issue, and what evidence shows when the previous authority ended?
+- **Cryptographic:** After signing methods change, can a reviewer still
+  verify the original bytes under the rules used at the time?
+
+These questions guide preparation and recovery tests. The four modes below
+describe how people connect, not guarantees that all five needs are met.
+
 ## Four operating modes
 
 | Mode | Meaning |
@@ -54,9 +73,8 @@ when one path is interrupted.
 | **Mobile Mode** | A phone or nearby device supplies temporary upstream connectivity while local services remain primary. |
 | **Community Mode** | Participating Mainstay instances exchange signed events, encrypted records, and value across a local network or mesh. A Lockbox can host one of those instances. |
 
-The same user app works across all four. A mode change alters availability and
-finality messaging without forcing people into an unfamiliar emergency
-interface.
+The goal is a familiar app across all four modes. Automatic transitions and
+community mesh operation remain design goals, not default installer features.
 
 ## Good boundaries, not barriers
 
@@ -76,10 +94,22 @@ meaning of the boundaries they cross.
 
 ## Records and evidence
 
-Spurline preserves relevant Nostr events locally. Grove preserves encrypted
-blobs. Acorn retains portable keys, records, and recovery material. When a
-network path returns, local activity can synchronize outward without losing
-its original signatures or evidence trail.
+Keep the signed event, the original artifact, and the means to retrieve and
+decrypt it. Having the event on Spurline does not make a missing file available
+from Grove. Selective replication across deployments is still a design goal.
+
+An optional Spurline witness can issue a separate signed receipt for an
+OpenETR record. The event ID identifies the event without its signature.
+The receipt's signed-event digest also commits to the exact signature observed.
+A reviewer can check both signatures and that binding. A successful check
+does not establish the witness's authority, the accuracy of its clock, or
+whether a later notice exists.
+
+Spurline has demonstrated a switch from ML-DSA to SLH-DSA for receipts.
+An operator approved the revised policy **until revoked**. This removes
+scheduled expiry, not the ability to suspend or revoke permission. Keep the
+earlier policies and keys needed for verification alongside the original
+evidence. The operator authorization itself still uses classical signatures.
 
 ## Two payment continuity paths
 
