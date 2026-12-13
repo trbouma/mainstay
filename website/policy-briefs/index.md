@@ -50,8 +50,8 @@ move value. These can be understood as **Clerk** and **Treasury** functions.
 The names are functional shorthand, not prescribed offices or governance
 models.
 
-In ordinary language, Mainstay expresses those functions as **Move Value.
-Check Status.** Value can include credits, claims, rights, custody, and goods;
+Mainstay helps people move value and check the status of records.
+Value can include credits, claims, rights, custody, and goods;
 status is established from verifiable evidence and remains subject to the
 recognition rules of the relevant community or institution.
 

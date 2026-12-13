@@ -9,7 +9,7 @@ description: Why sustainable communities need durable records and accountable wa
 
 ## Core proposition
 
-**Move Value. Check Status.**
+**Move Value. Keep Going.**
 
 Every institutionally sustainable community needs two enduring capabilities:
 
@@ -220,8 +220,8 @@ A sustainable community needs institutional memory and an accountable way to
 move value. Those are ancient requirements expressed here as Clerk and
 Treasury functions.
 
-In public-facing language, Mainstay reduces those functions to two familiar
-actions: **Move Value. Check Status.** Moving value exercises authorized
+These functions help communities keep going as conditions change.
+Moving value exercises authorized
 control; checking status uses verifiable evidence to understand what can
 currently be relied upon under the applicable rules.
 

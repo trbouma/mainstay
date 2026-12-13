@@ -8,7 +8,7 @@ implementation requirements named Clerk or Treasury.
 
 The frame is intended to simplify how Mainstay describes its purpose:
 
-> **Move Value. Check Status.**
+> **Move Value. Keep Going.**
 
 > Mainstay provides infrastructure for Clerk and Treasury functions:
 > preserving verifiable evidence of consequential acts and accountable,

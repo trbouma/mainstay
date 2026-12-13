@@ -244,12 +244,13 @@ statement when the surrounding copy makes its meaning explicit:
   that confidential affairs are not exposed by default.
 
 The line does not imply disregard for law, outside obligations, voluntary
-participants or interoperable relationships. Use **Move Value. Check Status.**
-as the primary capability proposition. Keep **There's no place like home.** as
+participants or interoperable relationships. Use **Move Value. Keep Going.**
+as the primary tagline. Keep **There's no place like home.** as
 the welcoming local-first expression, and use the governance statement where
 local policy, privacy and autonomy are already being explained.
 
-Use the proposition consistently:
+**Keep Going** expresses continuity, not guaranteed uptime. When describing
+what people can do, keep the two functions distinct:
 
 - **Move Value** includes transferring community-defined instruments, claims,
   rights, custody, control, and the evidence associated with physical goods;

@@ -1,6 +1,6 @@
 ---
 title: Mainstay
-description: Move Value. Check Status. Local-first software for community continuity.
+description: Move Value. Keep Going. Local-first software for community continuity.
 ---
 
 <section class="mainstay-hero" markdown>
@@ -9,7 +9,7 @@ description: Move Value. Check Status. Local-first software for community contin
 
 # Mainstay
 
-<p class="mainstay-tagline">Move Value. Check Status.</p>
+<p class="mainstay-tagline">Move Value. Keep Going.</p>
 
 <p class="mainstay-intro">Mainstay helps communities keep records, manage shared resources, and exchange value under their own rules, even when outside services are disrupted.</p>
 

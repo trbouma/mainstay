@@ -178,7 +178,7 @@ language. It must keep different mints, currencies, issuers, relays, and
 storage providers visible enough that convenience never becomes false
 equivalence.
 
-Across the family, the public proposition is **Move Value. Check Status.**
+Across the family, the public proposition is **Move Value. Keep Going.**
 Clear, Acorn, and the safebox applications support the movement of
 community-defined value. OpenETR and OpenQR support checking the consequential
 state of records and claims. Mainstay coordinates the experience while leaving

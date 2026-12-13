@@ -1,6 +1,6 @@
 # Mainstay
 
-**Move Value. Check Status.**
+**Move Value. Keep Going.**
 
 Mainstay is local-first software for community continuity. It helps people
 and organizations keep records, administer resources, and exchange value under

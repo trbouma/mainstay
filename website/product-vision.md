@@ -5,7 +5,7 @@ description: Mainstay's role in community continuity and cooperative independenc
 
 # Vision and Mandate
 
-**Move Value. Check Status.**
+**Move Value. Keep Going.**
 
 Our vision is for individuals, organizations, and communities to keep their
 own records, administer their resources, and exchange value under their own
@@ -127,7 +127,7 @@ on one central host.
 ```text
 Mainstay coordinates the software.
 Lockbox is the proposed appliance.
-Move Value. Check Status.
+Move Value. Keep Going.
 ```
 
 **Our House. Our Rules. Our Business.** is the governance expression of that
@@ -135,7 +135,7 @@ model: local stewardship, accountable procedures, ordinary work, and
 appropriate confidentiality within a community's legitimate scope.
 
 **There's no place like home.** remains the welcoming expression of Mainstay's
-local-first character. **Move Value. Check Status.** states what the community
+local-first character. **Move Value. Keep Going.** states what the community
 infrastructure is fundamentally there to do.
 
 Today Mainstay gives operators an installer and dashboard. Safebox Web is
