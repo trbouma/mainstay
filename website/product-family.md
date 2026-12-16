@@ -9,6 +9,9 @@ Mainstay brings together a set of independently useful products. Their clear
 boundaries are a strength: each component can be deployed, tested, replaced,
 and understood on its own.
 
+[Explore the Ecosystem Development Model](ecosystem-development-model.md)
+to see how a gift card in OakGate led to recovery work in Acorn and Clear.
+
 <div class="product-grid" markdown>
 
 <article class="product-card" markdown>

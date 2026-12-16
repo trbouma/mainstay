@@ -244,6 +244,7 @@ For any new cross-product requirement, ask:
 
 ## Related Notes
 
+- [Ecosystem Development Model · The OakGate gift card example](../website/ecosystem-development-model.md)
 - [Mainstay House Style and Family Audit](MAINSTAY-HOUSE-STYLE.md)
 - [Invariant Identity and Dynamic Resolution](INVARIANT-IDENTITY-AND-DYNAMIC-RESOLUTION.md)
 - [Identity, Resolution, and Event-Native Services](IDENTITY-RESOLUTION-AND-EVENT-NATIVE-SERVICES.md)
