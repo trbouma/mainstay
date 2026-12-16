@@ -20,6 +20,16 @@ answer each part of the question, and work in that repository until we
 can demonstrate the answer. Then we bring the pieces back together and
 test the original experience.
 
+The [Cascade Development Methodology](development-methodology.md) follows four
+cascading, iterative phases — **Possibility, Feasibility, Scalability
+and Usability**. The path below shows how one feasibility question took
+us across three repositories. A discovery in any of them can send us
+back to an earlier phase.
+
+[![OakGate defines the gift, Acorn tracks transfers, Clear restores lost signatures, Acorn resumes the transfer and OakGate tests checkout. Mainstay can coordinate deployment.](assets/gift-card-development.svg)](assets/gift-card-development.svg)
+
+*Follow the numbered steps to see how the work moved between repositories. [Open the full-size diagram](assets/gift-card-development.svg).*
+
 ## Where the work belongs
 
 | Question | Project | What it contributes |

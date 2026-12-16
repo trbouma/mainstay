@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 806" role="img" aria-labelledby="title desc">
+  <title id="title">Cascade Development Methodology</title>
+  <desc id="desc">Explore possibility. Establish feasibility. Prove scalability. Refine usability. Follow the blue arrows from Possibility to Feasibility, Scalability and Usability. The dashed amber path runs upward. Join it from any later phase and exit at any earlier one to explore an opportunity or resolve an issue.</desc>
+  <defs>
+    <marker id="forward" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path fill="#2f66d8" d="M0 0 14 7 0 14Z"/>
+    </marker>
+    <marker id="back" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path fill="#a9560c" d="M0 0 15 7.5 0 15Z"/>
+    </marker>
+    <style>
+      text {font-family:Arial,Helvetica,sans-serif;fill:#173b78}
+      .heading {font-size:32px;font-weight:700;letter-spacing:-.6px}
+      .question {font-size:23px;fill:#334f71}
+      .number {font-size:24px;font-weight:700;text-anchor:middle;fill:white}
+      .legend {font-size:22px;font-weight:700}
+      .advance {fill:none;stroke:#2f66d8;stroke-width:4;marker-end:url(#forward)}
+      .return {fill:none;stroke:#a9560c;stroke-width:3.5;stroke-dasharray:8 6;marker-end:url(#back)}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="958" height="804" rx="20" fill="#fff" stroke="#d2dfee" stroke-width="2"/>
+  <text x="44" y="66" font-size="45" font-weight="700" letter-spacing="-1.4"><tspan style="fill:#2f66d8">Cascade</tspan> Development Methodology</text>
+  <text x="46" y="108" font-size="24" style="fill:#334f71">Explore possibility. Establish feasibility. Prove scalability. Refine usability.</text>
+  <g transform="translate(0 110)">
+  <path class="advance" d="M46 53h54"/>
+  <text class="legend" x="116" y="61">Build on what you learn</text>
+  <path class="return" d="M491 53h-54"/>
+  <text class="legend" x="507" y="61" style="fill:#914606">Return to any earlier phase</text>
+  <path d="M44 88H916" stroke="#d2dfee" stroke-width="2"/>
+  <!-- Each forward step builds on the preceding phase. -->
+  <g class="advance">
+    <path d="M98 221v70q0 19 19 19h15"/>
+    <path d="M194 357v70q0 19 19 19h15"/>
+    <path d="M290 493v70q0 19 19 19h15"/>
+  </g>
+  <!-- Shared upward route. A branch can exit at any earlier phase. -->
+  <g class="return">
+    <path d="M814 582h60q18 0 18-18V490"/>
+    <path d="M892 490V351"/>
+    <path d="M892 351V215"/>
+    <path d="M892 215v-23q0-18-18-18H533"/>
+    <path d="M892 288H629"/>
+    <path d="M892 424H725"/>
+    <path d="M622 332H881"/>
+    <path d="M718 468H881"/>
+  </g>
+  <g fill="#a9560c">
+    <circle cx="892" cy="288" r="5"/><circle cx="892" cy="424" r="5"/>
+  </g>
+  <g transform="translate(46 124)">
+    <rect width="480" height="100" rx="14" fill="#edf3ff"/>
+    <circle cx="52" cy="50" r="30" fill="#2f66d8"/>
+    <text class="number" x="52" y="58">1</text>
+    <text class="heading" x="102" y="43">Possibility</text>
+    <text class="question" x="102" y="76">What could we do?</text>
+  </g>
+  <g transform="translate(142 260)">
+    <rect width="480" height="100" rx="14" fill="#edf3ff"/>
+    <circle cx="52" cy="50" r="30" fill="#2f66d8"/>
+    <text class="number" x="52" y="58">2</text>
+    <text class="heading" x="102" y="43">Feasibility</text>
+    <text class="question" x="102" y="76">Can we make it work?</text>
+  </g>
+  <g transform="translate(238 396)">
+    <rect width="480" height="100" rx="14" fill="#edf3ff"/>
+    <circle cx="52" cy="50" r="30" fill="#2f66d8"/>
+    <text class="number" x="52" y="58">3</text>
+    <text class="heading" x="102" y="43">Scalability</text>
+    <text class="question" x="102" y="76">Can it work at scale?</text>
+  </g>
+  <g transform="translate(334 532)">
+    <rect width="480" height="100" rx="14" fill="#edf3ff"/>
+    <circle cx="52" cy="50" r="30" fill="#2f66d8"/>
+    <text class="number" x="52" y="58">4</text>
+    <text class="heading" x="102" y="43">Usability</text>
+    <text class="question" x="102" y="76">Can people use it effectively?</text>
+  </g>
+  </g>
+</svg>

@@ -239,7 +239,7 @@ the whole system work. Each remains independently useful and replaceable.
 
 ### Supporting capabilities
 
-<div class="family-strip family-strip--support" markdown>
+<div class="family-strip" markdown>
 
 <a class="family-mark" href="https://trbouma.github.io/safebox-acorn/">
   <img src="assets/acorn-logo.png" alt="Acorn">
@@ -256,6 +256,10 @@ the whole system work. Each remains independently useful and replaceable.
 <a class="family-mark" href="https://trbouma.github.io/stroma/">
   <img src="assets/stroma-logo.png" alt="Stroma">
   <strong>Stroma</strong><span>Protocol library</span>
+</a>
+<a class="family-mark" href="development-methodology/">
+  <img src="assets/cascade-logo.svg" alt="">
+  <strong>Cascade</strong><span>Development methodology</span>
 </a>
 
 </div>

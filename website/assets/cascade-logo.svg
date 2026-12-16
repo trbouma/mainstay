@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Cascade</title>
+  <desc id="desc">Four blue tiers form a flowing C. An amber drop sits inside the curve.</desc>
+  <path fill="#2f66d8" d="M80 148C118 81 185 44 265 44c76 0 144 39 181 98l-88 48c-24-32-56-42-100-42Z"/>
+  <path fill="#398adc" d="M70 168h201c-53 9-86 33-99 78H48c1-28 8-54 22-78Z"/>
+  <path fill="#2161ae" d="M48 266h121c8 41 40 70 87 78H69c-12-24-19-50-21-78Z"/>
+  <path fill="#173b78" d="M80 364h178c44 0 76-10 100-42l88 48c-37 59-105 98-181 98-80 0-147-37-185-104Z"/>
+  <path fill="#e4a53a" d="M286 188c-12 32-49 57-49 88a49 49 0 0 0 98 0c0-31-37-56-49-88Z"/>
+</svg>

@@ -41,6 +41,7 @@ nav:
   - Understand Mainstay:
       - Vision and Mandate: product-vision.md
       - Product Family: product-family.md
+      - Cascade Development Methodology: development-methodology.md
       - Ecosystem Development Model: ecosystem-development-model.md
       - Continuity: continuity.md
       - Lockbox Appliance: lockbox.md

@@ -48,6 +48,7 @@ Design notes:
 - [Mainstay House Style and Family Audit](docs/MAINSTAY-HOUSE-STYLE.md)
 - [Product-Family Localization](docs/LOCALIZATION-DESIGN-NOTE.md)
 - [Ecosystem Responsibility Boundaries and Iterative Development](docs/ECOSYSTEM-RESPONSIBILITY-BOUNDARIES-AND-ITERATION.md)
+- [Cascade Development Methodology](website/development-methodology.md)
 - [Ecosystem Development Model · The OakGate gift card example](website/ecosystem-development-model.md)
 - [White-Label Branding and Experience Profiles](docs/WHITE-LABEL-BRANDING-DESIGN-NOTE.md)
 - [Mainstay Instance Lifecycle and Recovery](docs/MAINSTAY-INSTANCE-LIFECYCLE.md)
