@@ -59,6 +59,7 @@ Design notes:
 - [Clear Request Relay Policy](docs/CLEAR-REQUEST-RELAY-POLICY.md)
 - [mainstayctl Operator Utility](docs/MAINSTAYCTL-OPERATOR-UTILITY.md)
 - [Identity, Resolution, and Event-Native Services](docs/IDENTITY-RESOLUTION-AND-EVENT-NATIVE-SERVICES.md)
+- [Sponsored Capabilities · Grove and OakGate storage proposal](docs/SPONSORED-CAPABILITIES-DESIGN-NOTE.md)
 - [Service Identity and Operator Attestation](docs/SERVICE-IDENTITY-AND-OPERATOR-ATTESTATION-DESIGN-NOTE.md)
 - [Local Clear Transactions](docs/LOCAL-CLEAR-TRANSACTIONS-DESIGN-NOTE.md)
 - [Clear Transfer Routing and Reachability](docs/CLEAR-TRANSFER-ROUTING-AND-REACHABILITY.md)

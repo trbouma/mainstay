@@ -110,6 +110,10 @@ to receive it**. Redemption into a personal wallet, automatic returns at
 expiry and retirement of empty gifts remained planned workflows at this
 milestone.
 
+In the next stage, the same physical card received and spent both Cash
+and ImagineIF credits. [Cascade in action](cascade-in-action.md) follows
+the unexpected tap that led to two-way payments.
+
 ## Apply the model to the next feature
 
 1. **Describe the decision.** What should a person be able to do, and what could go wrong halfway through?

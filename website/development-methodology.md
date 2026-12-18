@@ -105,6 +105,11 @@ That last discovery can start a new cycle while work on the original
 gift continues. One feature may be ready for a usability study while a
 related idea is still a sketch.
 
+A pilot usually puts **Scalability** and **Usability** in the foreground.
+When someone tries an unexpected use, we can revisit **Possibility** and
+test its **Feasibility** while the pilot continues.
+[See Cascade in action in the OakGate card pilot](cascade-in-action.md).
+
 ## How Cascade complements Agile
 
 **Cascade responds to imagination and possibility. Agile responds to
@@ -127,6 +132,12 @@ The phase tells us **which question to pursue**. The
 choose **where to work on it**. A single feasibility experiment can take
 us from OakGate to Safebox Acorn to Clear and back again. Each project
 contributes evidence toward the same question.
+
+**Each project can work in a different phase at the same time.** Even
+within one project, the phase belongs to the question we’re asking.
+Grove can be improving storage reliability under **Scalability** while
+a new OakGate requirement takes upload authorization back to
+**Possibility** and **Feasibility**. [See how Grove and Spurline work alongside OakGate](cascade-in-action.md#different-projects-different-phases).
 
 For a short record of an iteration, write down the question, what we
 tried, what we observed and which phase we’ll visit next. That makes
