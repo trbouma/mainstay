@@ -49,6 +49,7 @@ Design notes:
 - [Product-Family Localization](docs/LOCALIZATION-DESIGN-NOTE.md)
 - [Ecosystem Responsibility Boundaries and Iterative Development](docs/ECOSYSTEM-RESPONSIBILITY-BOUNDARIES-AND-ITERATION.md)
 - [Cascade Development Methodology](website/development-methodology.md)
+- [Wallet reliability across Mainstay](website/wallet-reliability.md)
 - [Ecosystem Development Model · The OakGate gift card example](website/ecosystem-development-model.md)
 - [White-Label Branding and Experience Profiles](docs/WHITE-LABEL-BRANDING-DESIGN-NOTE.md)
 - [Mainstay Instance Lifecycle and Recovery](docs/MAINSTAY-INSTANCE-LIFECYCLE.md)

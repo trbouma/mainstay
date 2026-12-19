@@ -59,6 +59,11 @@ Grove and Spurline was **reliability**. That’s part of **Scalability**
 in Cascade. Can the services people already depend on keep doing their
 jobs as demand grows?
 
+A Clear withdrawal gave us a way to test that question. The mint swapped
+the proofs in 36 milliseconds, yet the wallet took almost six seconds to
+issue one Mint Note. [Follow the delay through Acorn and Spurline](wallet-reliability.md)
+and see what we observed in OakGate.
+
 Spurline summarizes relay activity hourly so visitors can see the latest
 figures without asking the relay to count events on every page view.
 We borrowed that approach for Grove. Its hourly summaries show how many
