@@ -15,6 +15,27 @@ We call this **cooperative independence**. A community can work with banks,
 public agencies, and neighbours without giving any one provider the only
 copy of its records or the only way to carry out its work.
 
+## Make the infrastructure boring
+
+Think about a shareholder vote. The shareholder expects to cast a vote
+and have it counted. Behind that ordinary experience, someone has to
+establish voting rights, process instructions and reconcile the result.
+The work matters most when something goes wrong.
+
+We want the same predictability for a community payment. If the connection
+drops at checkout, can the shop tell whether it was paid? Can the customer
+safely try again? Can a new operator restore the service and explain the
+outcome from the records?
+
+Those questions guide investment in **Clear**, **Spurline** and
+**Safebox-Acorn**. We want developers to rely on documented interfaces,
+operators to rehearse recovery, and applications to distinguish a pending
+transfer from a completed one. The [gift card example](ecosystem-development-model.md)
+shows how an interrupted payment led to recovery work across projects.
+
+Our measure of success is what others can build and keep running without
+having to recreate the underlying infrastructure.
+
 ## Our mandate
 
 1. **Recordkeeping.** Preserve original documents and the signed evidence

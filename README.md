@@ -2,9 +2,23 @@
 
 **Move Value. Keep Going.**
 
-Mainstay is local-first software for community continuity. It helps people
-and organizations keep records, administer resources, and exchange value under
-their own rules while working with others. We call that **cooperative independence**.
+Mainstay brings together open, local-first infrastructure for communities
+and developers. Build a voucher program, a payment terminal or a service
+that charges by the request. Start with the components you need and keep
+control of your records, operating rules and provider relationships.
+
+| What you need | Where to start |
+| --- | --- |
+| Issue credits under your treasury’s rules and check whether they have been spent | [Clear](https://trbouma.github.io/clear/) |
+| Publish and retrieve signed Nostr events on a relay you can operate | [Spurline](https://trbouma.github.io/spurline/) |
+| Give an application a wallet that can hold, send and receive value | [Safebox-Acorn](https://trbouma.github.io/safebox-acorn/) |
+
+Each project works independently. Mainstay coordinates them for communities
+that want to run services together. We call this ability to govern local
+work while cooperating with others **cooperative independence**.
+
+See [how to build on the infrastructure](website/product-family.md#what-can-you-build)
+and [what happens when a transfer is interrupted](website/ecosystem-development-model.md).
 
 The [vision and mandate](website/product-vision.md) cover four responsibilities:
 recordkeeping, treasury, access, and continuity. Mainstay coordinates services.

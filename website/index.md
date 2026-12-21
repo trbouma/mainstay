@@ -1,6 +1,6 @@
 ---
 title: Mainstay
-description: Move Value. Keep Going. Local-first software for community continuity.
+description: Build on Clear, Spurline and Safebox-Acorn to issue credits, exchange signed messages and move value under local rules.
 ---
 
 <section class="mainstay-hero" markdown>
@@ -11,10 +11,10 @@ description: Move Value. Keep Going. Local-first software for community continui
 
 <p class="mainstay-tagline">Move Value. Keep Going.</p>
 
-<p class="mainstay-intro">Mainstay helps communities keep records, manage shared resources, and exchange value under their own rules, even when outside services are disrupted.</p>
+<p class="mainstay-intro">Open infrastructure for communities and developers to build their own services, keep records locally and exchange value under their own rules.</p>
 
 [Vision and mandate](product-vision.md){ .md-button .md-button--primary }
-[Meet the product family](product-family.md){ .md-button }
+[Build with Mainstay](product-family.md#what-can-you-build){ .md-button }
 
 </section>
 
@@ -28,6 +28,21 @@ description: Move Value. Keep Going. Local-first software for community continui
 while choosing how to work with others.
 
 </div>
+
+## Issue value. Communicate. Transact.
+
+Imagine a food bank working with three local grocers. Its developers
+can focus on what happens at the checkout. They can reuse the machinery
+for issuing vouchers, delivering signed messages and paying from a wallet.
+
+- **[Clear](https://trbouma.github.io/clear/)** lets the food bank’s treasurer issue credits and lets shops check whether a credit has already been spent.
+- **[Spurline](https://trbouma.github.io/spurline/)** carries signed messages between applications on a relay the community can operate.
+- **[Safebox-Acorn](https://trbouma.github.io/safebox-acorn/)** gives developers wallet functions for holding, sending and receiving credits.
+
+The food bank decides who qualifies. Each grocer decides what it accepts.
+Another community can build a different program with the same components.
+
+[See what others can build](product-family.md#what-can-you-build) · [Our approach to reliability](product-vision.md#make-the-infrastructure-boring)
 
 ## Two fundamental functions
 
@@ -191,10 +206,9 @@ mesh.
 
 ## One house, distinct roles
 
-Mainstay is the unified local operating context. Within it, Clear and OpenETR
-create new practical value; Safebox Web, OakGate, and OpenQR provide distinct
-ways to enter, use, and inspect the system; and the supporting components make
-the whole system work. Each remains independently useful and replaceable.
+Mainstay coordinates services that can also run independently. A community
+can start with a wallet and a relay, connect to an existing mint, or run
+its own. The same infrastructure can support several applications.
 
 <figure class="mainstay-ecosystem-graphic">
   <a href="assets/mainstay-ecosystem.svg">
@@ -237,13 +251,13 @@ the whole system work. Each remains independently useful and replaceable.
 
 </div>
 
-### Supporting capabilities
+### Wallet, relay and shared tools
 
 <div class="family-strip" markdown>
 
 <a class="family-mark" href="https://trbouma.github.io/safebox-acorn/">
   <img src="assets/acorn-logo.png" alt="Acorn">
-  <strong>Acorn</strong><span>Portable authority</span>
+  <strong>Acorn</strong><span>Programmable wallet</span>
 </a>
 <a class="family-mark" href="https://trbouma.github.io/spurline/">
   <img src="assets/spurline-logo.svg" alt="Spurline">

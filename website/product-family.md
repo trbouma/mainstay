@@ -5,9 +5,23 @@ description: The sibling products Mainstay coordinates and Lockbox can run local
 
 # Product Family
 
-Mainstay brings together a set of independently useful products. Their clear
-boundaries are a strength: each component can be deployed, tested, replaced,
-and understood on its own.
+## What can you build?
+
+Start with the part your application needs. Use [Clear](#clear) to issue
+and validate credits, [Spurline](#spurline) to relay signed messages and
+[Safebox-Acorn](#acorn) to put a wallet in your application. You can use
+one component independently or have Mainstay coordinate a local deployment.
+
+Two working applications illustrate different ways to use the infrastructure.
+
+| Example | What the application decides | What another team could build |
+| --- | --- | --- |
+| [OakGate](#oakgate) | How a person signs in, manages a wallet and taps a card at checkout | A campus meal program with its own eligibility rules and checkout experience |
+| [Clear402](https://trbouma.github.io/clear402/) | Which services are offered, what each request costs and which credits are accepted | A translation service that accepts a research grant’s credits one request at a time |
+
+A developer could also give a [funded agent](https://trbouma.github.io/clear402/milestone-004/)
+a separate wallet to buy services within a budget. That proposed pilot
+would reuse the same payment capabilities in a new kind of application.
 
 [Explore the Ecosystem Development Model](ecosystem-development-model.md)
 to see how a gift card in OakGate led to recovery work in Acorn and Clear.
@@ -103,9 +117,9 @@ Selective synchronization and community mesh operation remain design goals.
 
 ## Clear
 
-The issuance, circulation and redemption machinery for organization-defined
-transferable units. Clear uses private Cashu bearer notes without requiring
-Bitcoin or Lightning settlement.
+Clear issues, validates and retires Cashu bearer notes under treasury
+authority. Each issuer defines what its credits represent and how it will
+honour them. Participating providers decide which credits to accept.
 
 [Visit Clear](https://trbouma.github.io/clear/)
 
