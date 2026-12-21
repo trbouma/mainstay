@@ -142,6 +142,36 @@ test for the stable reference that establishes the object's existence, not for
 the presence of a legacy URL field. A URL may be absent precisely because the
 route is intended to be resolved at use time.
 
+### Practical example: finding a wallet’s payment inbox
+
+In [OakGate milestone 078](https://github.com/trbouma/oakgate/blob/main/docs/078-standalone-acorn-payments.md),
+OakGate sent Cash and Clear Brazil credits to a standalone Acorn using
+only the wallet’s `npub` as the recipient identifier. The Acorn sent both
+assets back using the recipient’s OakGate payment address.
+
+The `npub` identified the wallet. To find a delivery path, OakGate looked
+up the wallet’s signed NIP-17 inbox list (kind `10050`), verified the
+signature against that public key and checked the advertised relay against
+its own delivery policy. Spurline served three distinct roles in the pilot:
+
+| Role | What Spurline did |
+| --- | --- |
+| Home relay | Stored the Acorn’s encrypted wallet data. |
+| Discovery relay | Returned the signed inbox list when OakGate queried the public key. |
+| Inbox relay | Received the encrypted payments for the Acorn. |
+
+The pilot worked because OakGate knew where to look. An `npub` alone
+contains no relay address. [OakGate proposal 079](https://github.com/trbouma/oakgate/blob/main/docs/079-npub-inbox-discovery.md)
+explores what happens when the wallets start on different relays. The
+recipient could share a relay hint alongside the `npub` or opt in to
+publishing the signed list on additional discovery relays. Neither approach
+requires a discovery relay to store wallet data or receive payments.
+
+A sender could therefore keep the same `npub` in a contact list while
+the recipient changes the inbox by signing a replacement list. The pilot
+demonstrated signed lookup on one relay. Cross-relay discovery and inbox
+changes remain untested in that pilot.
+
 ## Resilience Properties
 
 Identity-based resolution supports several kinds of continuity:
@@ -150,6 +180,36 @@ Identity-based resolution supports several kinds of continuity:
 
 A service can move among containers, hosts, jails, networks, and transports
 without forcing every durable record to be rewritten.
+
+### Clear example: a registrar suspends the mint’s domain
+
+Suppose a registrar suspends the domain serving a Clear mint. A holder
+still has the same credits, but their wallet can no longer reach the mint
+at its saved URL. The operator brings the same mint online under a new
+domain.
+
+| What the wallet relies on | Before and after the move |
+| --- | --- |
+| CMU | The same `cmu-<keyset-id>`, derived from the complete issuance keyset ID |
+| Issuance keyset | The original keys remain in use for the lifetime of this CMU |
+| Mint state | The same authoritative issuance and spent-proof records |
+| Mint URL | Changes from `https://mint.example.org` to `https://mint.example.net` |
+
+Under the [proposed Clear resolution model](CLEAR-TRANSFER-ROUTING-AND-REACHABILITY.md#remaining-work),
+the wallet would use the CMU’s keyset ID to identify the authorized mint
+service. It could then obtain a signed endpoint update through a channel
+independent of the suspended domain, verify it against the service’s
+trusted `npub`, and check that the new endpoint serves the expected
+keyset before submitting proofs.
+
+The operator must preserve the mint’s transaction history across the move.
+A copy of the public keys alone cannot tell the mint which proofs have
+already been spent. If the wallet cannot verify a replacement route, it
+should retain the proofs and report the mint as temporarily unreachable.
+
+Changing the URL requires no exchange or reissuance of credits. Changing
+the issuance keyset would create a different CMU. Automatic discovery of
+replacement mint URLs remains proposed.
 
 ### Connectivity continuity
 
