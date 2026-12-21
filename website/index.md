@@ -297,6 +297,7 @@ reported observing. Trust in the witness, its clock, and its authority are
 separate decisions.
 
 [Understand continuity](continuity.md){ .md-button .md-button--primary }
+[What happens when an address changes?](invariant-identity-and-dynamic-resolution.md){ .md-button }
 
 ## Policy briefs
 

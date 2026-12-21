@@ -27,6 +27,10 @@ than treating a Docker name, domain, or public IP address as the durable
 identity. Losing one path therefore does not require losing or renaming the
 thing it reached.
 
+[Invariant Identity and Dynamic Resolution](invariant-identity-and-dynamic-resolution.md)
+explains how OakGate found a standalone wallet and how a Clear mint
+could change its web address while preserving the same credits.
+
 Continuity means that keys, records, and value remain usable when external
 conditions change. It does not mean pretending every action has the same level
 of finality.

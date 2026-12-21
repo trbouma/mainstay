@@ -46,6 +46,7 @@ nav:
       - Wallet reliability across Mainstay: wallet-reliability.md
       - Ecosystem Development Model: ecosystem-development-model.md
       - Continuity: continuity.md
+      - Invariant Identity and Dynamic Resolution: invariant-identity-and-dynamic-resolution.md
       - Lockbox Appliance: lockbox.md
   - Policy Briefs:
       - Overview: policy-briefs/index.md
