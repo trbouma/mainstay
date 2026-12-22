@@ -212,7 +212,7 @@ its own. The same infrastructure can support several applications.
 
 <figure class="mainstay-ecosystem-graphic">
   <a href="assets/mainstay-ecosystem.svg">
-    <img src="assets/mainstay-ecosystem.png" alt="The Mainstay ecosystem: Mainstay, Safebox Web, OakGate, OpenQR, Clear, OpenETR, Acorn, Spurline, Grove, and Stroma">
+    <img src="assets/mainstay-ecosystem.png" alt="The Mainstay ecosystem: Mainstay, Safebox Web, OakGate, OpenQR, SmartThing, Clear, OpenETR, Acorn, Spurline, Grove, and Stroma">
   </a>
   <figcaption><a href="assets/mainstay-ecosystem.svg">View the full-size Mainstay ecosystem graphic</a></figcaption>
 </figure>
@@ -247,6 +247,10 @@ its own. The same infrastructure can support several applications.
 <a class="family-feature" href="https://trbouma.github.io/openqr/">
   <img src="assets/openqr-logo.svg" alt="OpenQR">
   <span><strong>OpenQR</strong><small>Scan, resolve, retrieve, and inspect exact artifacts and their signed evidence.</small></span>
+</a>
+<a class="family-feature" href="product-family/#smartthing">
+  <img src="assets/smartthing-logo.svg" alt="">
+  <span><strong>SmartThing</strong><small>A pocket device that pays for each AI answer and keeps the change. Top it up from OakGate over Bluetooth.</small></span>
 </a>
 
 </div>

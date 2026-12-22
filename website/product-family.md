@@ -1,6 +1,6 @@
 ---
 title: Product Family
-description: The sibling products Mainstay coordinates and Lockbox can run locally.
+description: Explore the Mainstay infrastructure and the applications and devices built with it.
 ---
 
 # Product Family
@@ -12,12 +12,13 @@ and validate credits, [Spurline](#spurline) to relay signed messages and
 [Safebox-Acorn](#acorn) to put a wallet in your application. You can use
 one component independently or have Mainstay coordinate a local deployment.
 
-Two working applications illustrate different ways to use the infrastructure.
+Three working examples illustrate different ways to use the infrastructure.
 
 | Example | What the application decides | What another team could build |
 | --- | --- | --- |
 | [OakGate](#oakgate) | How a person signs in, manages a wallet and taps a card at checkout | A campus meal program with its own eligibility rules and checkout experience |
 | [Clear402](https://trbouma.github.io/clear402/) | Which services are offered, what each request costs and which credits are accepted | A translation service that accepts a research grant’s credits one request at a time |
+| [SmartThing](#smartthing) | When a device buys an answer and how much it can spend | A classroom trivia display that runs on a teacher’s prepaid budget |
 
 A developer could also give a [funded agent](https://trbouma.github.io/clear402/milestone-004/)
 a separate wallet to buy services within a budget. That proposed pilot
@@ -174,6 +175,27 @@ payments, record checks, and point-of-sale workflows. It can verify witness
 receipts independently of the application that presented the record.
 
 [Visit OakGate](https://trbouma.github.io/oakgate/)
+
+</article>
+
+<article class="product-card" markdown>
+
+<a href="https://github.com/trbouma/smartthing" aria-label="Visit SmartThing on GitHub">
+  <img src="../assets/smartthing-logo.svg" alt="SmartThing">
+</a>
+
+## SmartThing
+
+Give a device ten Inference Credits and it can buy ten answers at one credit
+each. Press a button to get a trivia fact, continue a haiku or ask “Why?”
+again. The device pays [Clear402](https://trbouma.github.io/clear402/) over
+Wi-Fi and saves the change for the next request.
+
+When the credits run out, bring an Android phone nearby and send more
+from [OakGate](#oakgate) over Bluetooth. The device needs no AI provider
+account or API key.
+
+[Explore SmartThing on GitHub](https://github.com/trbouma/smartthing)
 
 </article>
 

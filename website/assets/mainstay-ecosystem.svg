@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
   <title id="title">The Mainstay ecosystem</title>
-  <desc id="desc">Mainstay and the nine products in its family: Safebox Web, OakGate, OpenQR, Clear, OpenETR, Acorn, Spurline, Grove, and Stroma.</desc>
+  <desc id="desc">Mainstay and the ten products in its family: Safebox Web, OakGate, OpenQR, SmartThing, Clear, OpenETR, Acorn, Spurline, Grove, and Stroma.</desc>
   <defs>
     <linearGradient id="background" x1="120" y1="60" x2="1480" y2="840" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#f9fbff"/>
@@ -19,32 +19,65 @@
   <image x="731" y="100" width="138" height="138" preserveAspectRatio="xMidYMid meet" xlink:href="mainstay-logo.svg" href="mainstay-logo.svg"/>
   <text x="800" y="258" fill="#173b78" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle">Mainstay</text>
   <path d="M800 285v18M298 303h1004" fill="none" stroke="#2f66d8" stroke-width="3" stroke-linecap="round" stroke-opacity="0.22"/>
-  <g filter="url(#shadow)" fill="#ffffff">
-    <rect x="145" y="324" width="410" height="142" rx="22"/><rect x="595" y="324" width="410" height="142" rx="22"/><rect x="1045" y="324" width="410" height="142" rx="22"/>
-    <rect x="145" y="493" width="410" height="142" rx="22"/><rect x="595" y="493" width="410" height="142" rx="22"/><rect x="1045" y="493" width="410" height="142" rx="22"/>
-    <rect x="145" y="662" width="410" height="142" rx="22"/><rect x="595" y="662" width="410" height="142" rx="22"/><rect x="1045" y="662" width="410" height="142" rx="22"/>
+  <g transform="translate(240 326)" font-family="Inter, Arial, sans-serif" text-anchor="middle">
+    <rect x="-128" width="256" height="220" rx="22" fill="#fff" filter="url(#shadow)"/>
+    <image x="-57" y="14" width="114" height="114" xlink:href="safebox-logo.png" href="safebox-logo.png"/>
+    <text y="158" fill="#173b78" font-size="26" font-weight="700">Safebox Web</text>
+    <text y="189" fill="#455777" font-size="18">direct access</text>
   </g>
-  <g>
-    <image x="175" y="345" width="100" height="100" preserveAspectRatio="xMidYMid meet" xlink:href="safebox-logo.png" href="safebox-logo.png"/>
-    <image x="625" y="345" width="100" height="100" preserveAspectRatio="xMidYMid meet" xlink:href="oakgate-logo.png" href="oakgate-logo.png"/>
-    <image x="1075" y="345" width="100" height="100" preserveAspectRatio="xMidYMid meet" xlink:href="openqr-logo.svg" href="openqr-logo.svg"/>
-    <image x="175" y="514" width="100" height="100" preserveAspectRatio="xMidYMid meet" xlink:href="clear-logo.svg" href="clear-logo.svg"/>
-    <image x="625" y="514" width="100" height="100" preserveAspectRatio="xMidYMid meet" xlink:href="openetr-logo.png" href="openetr-logo.png"/>
-    <image x="1075" y="514" width="100" height="100" preserveAspectRatio="xMidYMid meet" xlink:href="acorn-logo.png" href="acorn-logo.png"/>
-    <image x="175" y="683" width="100" height="100" preserveAspectRatio="xMidYMid meet" xlink:href="spurline-logo.svg" href="spurline-logo.svg"/>
-    <image x="625" y="683" width="100" height="100" preserveAspectRatio="xMidYMid meet" xlink:href="grove-logo.png" href="grove-logo.png"/>
-    <image x="1075" y="683" width="100" height="100" preserveAspectRatio="xMidYMid meet" xlink:href="stroma-logo.png" href="stroma-logo.png"/>
+  <g transform="translate(520 326)" font-family="Inter, Arial, sans-serif" text-anchor="middle">
+    <rect x="-128" width="256" height="220" rx="22" fill="#fff" filter="url(#shadow)"/>
+    <image x="-57" y="14" width="114" height="114" xlink:href="oakgate-logo.png" href="oakgate-logo.png"/>
+    <text y="158" fill="#173b78" font-size="26" font-weight="700">OakGate</text>
+    <text y="189" fill="#455777" font-size="18">managed access</text>
   </g>
-  <g fill="#173b78" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700">
-    <text x="300" y="383">Safebox Web</text><text x="300" y="418" fill="#455777" font-size="17" font-weight="400">direct access</text>
-    <text x="750" y="383">OakGate</text><text x="750" y="418" fill="#455777" font-size="17" font-weight="400">managed access</text>
-    <text x="1200" y="383">OpenQR</text><text x="1200" y="418" fill="#455777" font-size="17" font-weight="400">scan and inspect</text>
-    <text x="300" y="552">Clear</text><text x="300" y="587" fill="#455777" font-size="17" font-weight="400">community value</text>
-    <text x="750" y="552">OpenETR</text><text x="750" y="587" fill="#455777" font-size="17" font-weight="400">verifiable evidence</text>
-    <text x="1200" y="552">Acorn</text><text x="1200" y="587" fill="#455777" font-size="17" font-weight="400">portable authority</text>
-    <text x="300" y="721">Spurline</text><text x="300" y="756" fill="#455777" font-size="17" font-weight="400">signed events</text>
-    <text x="750" y="721">Grove</text><text x="750" y="756" fill="#455777" font-size="17" font-weight="400">encrypted storage</text>
-    <text x="1200" y="721">Stroma</text><text x="1200" y="756" fill="#455777" font-size="17" font-weight="400">protocol library</text>
+  <g transform="translate(800 326)" font-family="Inter, Arial, sans-serif" text-anchor="middle">
+    <rect x="-128" width="256" height="220" rx="22" fill="#fff" filter="url(#shadow)"/>
+    <image x="-57" y="14" width="114" height="114" xlink:href="openqr-logo.svg" href="openqr-logo.svg"/>
+    <text y="158" fill="#173b78" font-size="26" font-weight="700">OpenQR</text>
+    <text y="189" fill="#455777" font-size="18">scan and inspect</text>
+  </g>
+  <g transform="translate(1080 326)" font-family="Inter, Arial, sans-serif" text-anchor="middle">
+    <rect x="-128" width="256" height="220" rx="22" fill="#fff" filter="url(#shadow)"/>
+    <image x="-57" y="14" width="114" height="114" xlink:href="smartthing-logo.svg" href="smartthing-logo.svg"/>
+    <text y="158" fill="#173b78" font-size="26" font-weight="700">SmartThing</text>
+    <text y="189" fill="#455777" font-size="18">funded devices</text>
+  </g>
+  <g transform="translate(1360 326)" font-family="Inter, Arial, sans-serif" text-anchor="middle">
+    <rect x="-128" width="256" height="220" rx="22" fill="#fff" filter="url(#shadow)"/>
+    <image x="-57" y="14" width="114" height="114" xlink:href="clear-logo.svg" href="clear-logo.svg"/>
+    <text y="158" fill="#173b78" font-size="26" font-weight="700">Clear</text>
+    <text y="189" fill="#455777" font-size="18">community value</text>
+  </g>
+  <g transform="translate(240 570)" font-family="Inter, Arial, sans-serif" text-anchor="middle">
+    <rect x="-128" width="256" height="220" rx="22" fill="#fff" filter="url(#shadow)"/>
+    <image x="-57" y="14" width="114" height="114" xlink:href="openetr-logo.png" href="openetr-logo.png"/>
+    <text y="158" fill="#173b78" font-size="26" font-weight="700">OpenETR</text>
+    <text y="189" fill="#455777" font-size="18">verifiable evidence</text>
+  </g>
+  <g transform="translate(520 570)" font-family="Inter, Arial, sans-serif" text-anchor="middle">
+    <rect x="-128" width="256" height="220" rx="22" fill="#fff" filter="url(#shadow)"/>
+    <image x="-57" y="14" width="114" height="114" xlink:href="acorn-logo.png" href="acorn-logo.png"/>
+    <text y="158" fill="#173b78" font-size="26" font-weight="700">Acorn</text>
+    <text y="189" fill="#455777" font-size="18">portable authority</text>
+  </g>
+  <g transform="translate(800 570)" font-family="Inter, Arial, sans-serif" text-anchor="middle">
+    <rect x="-128" width="256" height="220" rx="22" fill="#fff" filter="url(#shadow)"/>
+    <image x="-57" y="14" width="114" height="114" xlink:href="spurline-logo.svg" href="spurline-logo.svg"/>
+    <text y="158" fill="#173b78" font-size="26" font-weight="700">Spurline</text>
+    <text y="189" fill="#455777" font-size="18">signed events</text>
+  </g>
+  <g transform="translate(1080 570)" font-family="Inter, Arial, sans-serif" text-anchor="middle">
+    <rect x="-128" width="256" height="220" rx="22" fill="#fff" filter="url(#shadow)"/>
+    <image x="-57" y="14" width="114" height="114" xlink:href="grove-logo.png" href="grove-logo.png"/>
+    <text y="158" fill="#173b78" font-size="26" font-weight="700">Grove</text>
+    <text y="189" fill="#455777" font-size="18">encrypted storage</text>
+  </g>
+  <g transform="translate(1360 570)" font-family="Inter, Arial, sans-serif" text-anchor="middle">
+    <rect x="-128" width="256" height="220" rx="22" fill="#fff" filter="url(#shadow)"/>
+    <image x="-57" y="14" width="114" height="114" xlink:href="stroma-logo.png" href="stroma-logo.png"/>
+    <text y="158" fill="#173b78" font-size="26" font-weight="700">Stroma</text>
+    <text y="189" fill="#455777" font-size="18">protocol library</text>
   </g>
   <text x="800" y="858" fill="#2f66d8" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle">Move Value. Keep Going.</text>
 </svg>
