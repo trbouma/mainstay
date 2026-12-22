@@ -248,7 +248,7 @@ its own. The same infrastructure can support several applications.
   <img src="assets/openqr-logo.svg" alt="OpenQR">
   <span><strong>OpenQR</strong><small>Scan, resolve, retrieve, and inspect exact artifacts and their signed evidence.</small></span>
 </a>
-<a class="family-feature" href="product-family/#smartthing">
+<a class="family-feature" href="https://trbouma.github.io/smartthing/">
   <img src="assets/smartthing-logo.svg" alt="">
   <span><strong>SmartThing</strong><small>A pocket device that pays for each AI answer and keeps the change. Top it up from OakGate over Bluetooth.</small></span>
 </a>

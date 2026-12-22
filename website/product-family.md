@@ -180,7 +180,7 @@ receipts independently of the application that presented the record.
 
 <article class="product-card" markdown>
 
-<a href="https://github.com/trbouma/smartthing" aria-label="Visit SmartThing on GitHub">
+<a href="https://trbouma.github.io/smartthing/" aria-label="Visit the SmartThing documentation">
   <img src="../assets/smartthing-logo.svg" alt="SmartThing">
 </a>
 
@@ -195,7 +195,7 @@ When the credits run out, bring an Android phone nearby and send more
 from [OakGate](#oakgate) over Bluetooth. The device needs no AI provider
 account or API key.
 
-[Explore SmartThing on GitHub](https://github.com/trbouma/smartthing)
+[Explore the SmartThing documentation](https://trbouma.github.io/smartthing/)
 
 </article>
 
