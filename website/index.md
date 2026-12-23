@@ -248,7 +248,7 @@ its own. The same infrastructure can support several applications.
   <img src="assets/openqr-logo.svg" alt="OpenQR">
   <span><strong>OpenQR</strong><small>Scan, resolve, retrieve, and inspect exact artifacts and their signed evidence.</small></span>
 </a>
-<a class="family-feature" href="https://trbouma.github.io/smartthing/">
+<a class="family-feature" href="https://smartthing.safebox.dev/">
   <img src="assets/smartthing-logo.svg" alt="">
   <span><strong>SmartThing</strong><small>A pocket device that pays for each AI answer and keeps the change. Top it up from OakGate over Bluetooth.</small></span>
 </a>
@@ -288,6 +288,14 @@ protocols let keys, records, value, and signed evidence move across compatible
 applications and infrastructure without collapsing those responsibilities.
 
 [See how the family fits together](product-family.md){ .md-button }
+
+## Who holds the allowance?
+
+A software assistant can buy a translation. A pocket display can buy an
+answer. Both can spend credits you give them while you keep control of
+your account.
+
+[Explore Funded Agents, Funded Things and Prepaid Intelligence](funded-agents-and-things.md)
 
 ## Continuity without ambiguity
 

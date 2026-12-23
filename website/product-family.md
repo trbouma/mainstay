@@ -20,9 +20,12 @@ Three working examples illustrate different ways to use the infrastructure.
 | [Clear402](https://trbouma.github.io/clear402/) | Which services are offered, what each request costs and which credits are accepted | A translation service that accepts a research grant’s credits one request at a time |
 | [SmartThing](#smartthing) | When a device buys an answer and how much it can spend | A classroom trivia display that runs on a teacher’s prepaid budget |
 
-A developer could also give a [funded agent](https://trbouma.github.io/clear402/milestone-004/)
-a separate wallet to buy services within a budget. That proposed pilot
-would reuse the same payment capabilities in a new kind of application.
+**Funded Agents** and **Funded Things** can hold a budget in a wallet
+or carry a bearer token directly. Clear402 has accepted payments from
+both software and a pocket display. **Prepaid Intelligence** describes
+how either can buy AI services from an allowance funded in advance.
+
+[Compare the two kinds of buyer and follow their purchases](funded-agents-and-things.md).
 
 [Explore the Ecosystem Development Model](ecosystem-development-model.md)
 to see how a gift card in OakGate led to recovery work in Acorn and Clear.
@@ -180,7 +183,7 @@ receipts independently of the application that presented the record.
 
 <article class="product-card" markdown>
 
-<a href="https://trbouma.github.io/smartthing/" aria-label="Visit the SmartThing documentation">
+<a href="https://smartthing.safebox.dev/" aria-label="Visit the SmartThing documentation">
   <img src="../assets/smartthing-logo.svg" alt="SmartThing">
 </a>
 
@@ -195,7 +198,7 @@ When the credits run out, bring an Android phone nearby and send more
 from [OakGate](#oakgate) over Bluetooth. The device needs no AI provider
 account or API key.
 
-[Explore the SmartThing documentation](https://trbouma.github.io/smartthing/)
+[Explore the SmartThing documentation](https://smartthing.safebox.dev/)
 
 </article>
 

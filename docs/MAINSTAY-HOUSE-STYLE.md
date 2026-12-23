@@ -24,6 +24,18 @@ The companion
 [ecosystem responsibility note](ECOSYSTEM-RESPONSIBILITY-BOUNDARIES-AND-ITERATION.md)
 defines how those roles are assigned during cross-repository development.
 
+## Spending vocabulary
+
+Use **Funded Agents** for software and **Funded Things** for devices
+that hold value they can spend. Use **Prepaid Intelligence** for the
+commercial model of buying AI services from a prepaid allowance.
+Use the singular when describing one agent or device.
+
+Describe permission to charge a funder’s account as **delegated spending**
+and a transfer of spendable value as **funded spending**. A spending cap
+alone does not tell readers which arrangement applies. See the
+[shared definitions and examples](../website/funded-agents-and-things.md).
+
 ## Applicability
 
 The family contains four different kinds of component:
