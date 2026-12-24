@@ -38,9 +38,9 @@ Imagine a resort guest choosing where to spend lunch credits. At a participating
 
 ### Agents
 
-A software agent started with two credits. It bought one answer from Clear402, refreshed its change and spent the remaining credit on a second answer.
+In a [Clear402 trial](https://trbouma.github.io/clear402/milestone-006/), an agent bought two answers with two credits. Taskwell lets you simulate what happens when the next step needs another credit.
 
-[Follow the Clear402 trial](https://trbouma.github.io/clear402/milestone-006/)
+[Try the Taskwell simulation](https://trbouma.github.io/taskwell/)
 
 </article>
 
@@ -262,7 +262,7 @@ its own. The same infrastructure can support several applications.
 
 <figure class="mainstay-ecosystem-graphic">
   <a href="assets/mainstay-ecosystem.svg">
-    <img src="assets/mainstay-ecosystem.png" alt="The Mainstay ecosystem: Mainstay, Safebox Web, OakGate, OpenQR, SmartThing, Clear, OpenETR, Acorn, Spurline, Grove, and Stroma">
+    <img src="assets/mainstay-ecosystem.png" alt="The Mainstay ecosystem: Mainstay, Safebox Web, OakGate, OpenQR, Clear402, Taskwell, SmartThing, Clear, OpenETR, Acorn, Spurline, Grove, and Stroma">
   </a>
   <figcaption><a href="assets/mainstay-ecosystem.svg">View the full-size Mainstay ecosystem graphic</a></figcaption>
 </figure>
@@ -282,7 +282,7 @@ its own. The same infrastructure can support several applications.
 
 </div>
 
-### Access and inspection
+### Access, inspection and prepaid AI
 
 <div class="family-value-grid" markdown>
 
@@ -297,6 +297,14 @@ its own. The same infrastructure can support several applications.
 <a class="family-feature" href="https://trbouma.github.io/openqr/">
   <img src="assets/openqr-logo.svg" alt="OpenQR">
   <span><strong>OpenQR</strong><small>Scan, resolve, retrieve, and inspect exact artifacts and their signed evidence.</small></span>
+</a>
+<a class="family-feature" href="https://trbouma.github.io/clear402/">
+  <img src="assets/clear402-logo.svg" alt="">
+  <span><strong>Clear402</strong><small>Buy an AI answer with credits or bitcoin. On supported offers, keep the change for another request.</small></span>
+</a>
+<a class="family-feature" href="https://trbouma.github.io/taskwell/">
+  <img src="assets/taskwell-logo.svg" alt="">
+  <span><strong>Taskwell</strong><small>Try a simulated research task. Give an agent two credits and decide whether to fund the final comparison.</small></span>
 </a>
 <a class="family-feature" href="https://smartthing.safebox.dev/">
   <img src="assets/smartthing-logo.svg" alt="">

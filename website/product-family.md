@@ -12,12 +12,13 @@ and validate credits, [Spurline](#spurline) to relay signed messages and
 [Safebox-Acorn](#acorn) to put a wallet in your application. You can use
 one component independently or have Mainstay coordinate a local deployment.
 
-Three working examples illustrate different ways to use the infrastructure.
+OakGate, Clear402 and SmartThing demonstrate live payments. Taskwell explores a proposed agent workflow through a simulation.
 
 | Example | What the application decides | What another team could build |
 | --- | --- | --- |
 | [OakGate](#oakgate) | How a person signs in, manages a wallet and taps a card at checkout | A campus meal program with its own eligibility rules and checkout experience |
-| [Clear402](https://trbouma.github.io/clear402/) | Which services are offered, what each request costs and which credits are accepted | A translation service that accepts a research grant’s credits one request at a time |
+| [Clear402](#clear402) | Which services are offered, what each request costs and which credits are accepted | A translation service that accepts a research grant’s credits one request at a time |
+| [Taskwell](#taskwell) | How a software agent could pause and resume work within a prepaid budget | A research assistant that compares proposals with a fixed allowance |
 | [SmartThing](#smartthing) | When a device buys an answer and how much it can spend | A classroom trivia display that runs on a teacher’s prepaid budget |
 
 **Funded Agents** and **Funded Things** can hold a budget in a wallet
@@ -178,6 +179,41 @@ payments, record checks, and point-of-sale workflows. It can verify witness
 receipts independently of the application that presented the record.
 
 [Visit OakGate](https://trbouma.github.io/oakgate/)
+
+</article>
+
+<article class="product-card" markdown>
+
+<a href="https://trbouma.github.io/clear402/" aria-label="Visit the Clear402 documentation">
+  <img src="../assets/clear402-logo.svg" alt="Clear402">
+</a>
+
+## Clear402
+
+Clear402 quotes a price for a model response or service such as a news
+briefing. A person, agent or device can pay with a supported token without
+opening an account with the model provider. Eligible purchases return
+unused value as a fresh token.
+
+[Explore Clear402](https://trbouma.github.io/clear402/)
+
+</article>
+
+<article class="product-card" markdown>
+
+<a href="https://trbouma.github.io/taskwell/" aria-label="Visit the Taskwell documentation">
+  <img src="../assets/taskwell-logo.svg" alt="Taskwell">
+</a>
+
+## Taskwell
+
+**Give an agent an allowance. Let it get to work.**
+
+Taskwell is a proposed harness for running software agents. It would
+save progress between steps and use the Clear402 client to buy answers.
+In the simulation, you decide whether to add a credit to finish a task.
+
+[Try Taskwell](https://trbouma.github.io/taskwell/) · [Read the design](https://trbouma.github.io/taskwell/001-funded-agent-harness-architecture/)
 
 </article>
 

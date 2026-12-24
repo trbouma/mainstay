@@ -56,6 +56,11 @@ trust. See [Invariant Identity and Dynamic Resolution](docs/INVARIANT-IDENTITY-A
 Start with the [first-time start guide](website/getting-started.md) for either
 a quick testing deployment or a planned production initialization.
 
+[Taskwell](https://trbouma.github.io/taskwell/) explores how a software
+agent could buy answers from [Clear402](https://trbouma.github.io/clear402/)
+with a prepaid allowance. Try the two-credit simulation or see how
+[SmartThing](https://smartthing.safebox.dev/) uses an allowance on a device.
+
 For the shared vocabulary of funded software, devices and AI services, see
 [Funded Agents, Funded Things and Prepaid Intelligence](website/funded-agents-and-things.md).
 

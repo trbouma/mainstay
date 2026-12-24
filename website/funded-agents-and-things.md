@@ -71,6 +71,21 @@ It has no model-provider API key of its own.
 
 [Read SmartThing 001 · Funded Things](https://smartthing.safebox.dev/milestone-001/)
 
+## What happens when an agent runs out of credits?
+
+In the [Taskwell simulation](https://trbouma.github.io/taskwell/), a
+volunteer asks an agent to compare two community garden proposals.
+The agent spends one credit summarizing each proposal. With both
+summaries in hand and no credits left, the volunteer can stop or
+add one more credit for the comparison.
+
+[Taskwell](product-family.md#taskwell) would keep track of the work.
+[Clear402](product-family.md#clear402) handles the individual purchases.
+If a connection drops during payment, the proposed harness checks the
+original purchase before spending again. The simulation uses no real funds.
+
+[Explore the Taskwell walkthrough](https://trbouma.github.io/taskwell/funded-task/)
+
 ## Prepaid Intelligence at the shop
 
 Imagine a question box with **100 credits included** printed on the
