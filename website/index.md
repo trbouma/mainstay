@@ -1,22 +1,72 @@
 ---
-title: Mainstay
-description: Build on Clear, Spurline and Safebox-Acorn to issue credits, exchange signed messages and move value under local rules.
+title: Digital Spending Solutions
+description: Give people, software agents and connected devices digital value to spend. Explore Mainstay’s open tools for issuing credits, funding wallets and buying services.
+hide:
+  - toc
 ---
 
 <section class="mainstay-hero" markdown>
 
-<img class="mainstay-hero-mark" src="assets/mainstay-logo.svg" alt="Mainstay">
+<div class="mainstay-brand"><img class="mainstay-hero-mark" src="assets/mainstay-logo.svg" alt="">Mainstay</div>
 
-# Mainstay
+<p class="mainstay-category">Digital Spending Solutions</p>
 
-<p class="mainstay-tagline">Move Value. Keep Going.</p>
+# Digital value for people, agents and things
 
-<p class="mainstay-intro">Open infrastructure for communities and developers to build their own services, keep records locally and exchange value under their own rules.</p>
+<p class="mainstay-intro">Give a guest a meal allowance, a software agent a budget or a connected device credits for its next answer. They can spend the value you give them while you keep control of your account.</p>
 
-[Vision and mandate](product-vision.md){ .md-button .md-button--primary }
+[Explore spending solutions](#who-holds-the-allowance){ .md-button .md-button--primary }
 [Build with Mainstay](product-family.md#what-can-you-build){ .md-button }
 
 </section>
+
+## Who holds the allowance?
+
+<div class="mainstay-grid spending-grid" markdown>
+
+<article class="mainstay-card" markdown>
+
+### People
+
+Imagine a resort guest choosing where to spend lunch credits. At a participating café, the guest could tap a card to pay from the allowance.
+
+[See how OakGate gift cards work](ecosystem-development-model.md)
+
+</article>
+
+<article class="mainstay-card" markdown>
+
+### Agents
+
+A software agent started with two credits. It bought one answer from Clear402, refreshed its change and spent the remaining credit on a second answer.
+
+[Follow the Clear402 trial](https://trbouma.github.io/clear402/milestone-006/)
+
+</article>
+
+<article class="mainstay-card" markdown>
+
+### Things
+
+A phone sent credits to a SmartThing pocket display over Bluetooth. Once funded, the display could buy answers from Clear402 over Wi-Fi and keep the change.
+
+[See SmartThing in action](https://smartthing.safebox.dev/milestone-001/)
+
+</article>
+
+</div>
+
+## What is digital value?
+
+Digital value can be a voucher for a meal, a community credit or an allowance
+for an online service. The issuer defines what each credit represents and how
+it will be honoured. Each provider decides which credits to accept.
+
+With a funded allowance, the holder can spend the credits already transferred.
+You decide whether to send more. A bearer credit generally cannot be recalled
+once you give it away.
+
+[Compare funded and delegated spending](funded-agents-and-things.md#who-controls-the-next-payment)
 
 <figure class="mainstay-home-image">
   <img src="assets/mainstay-community-resort.jpg" alt="A welcoming coastal resort community beside a mountain inlet, with shared paths, gathering places, and a small Mainstay trail marker">
@@ -29,7 +79,7 @@ while choosing how to work with others.
 
 </div>
 
-## Issue value. Communicate. Transact.
+## Build a spending program { #issue-value-communicate-transact }
 
 Imagine a food bank working with three local grocers. Its developers
 can focus on what happens at the checkout. They can reuse the machinery
@@ -288,14 +338,6 @@ protocols let keys, records, value, and signed evidence move across compatible
 applications and infrastructure without collapsing those responsibilities.
 
 [See how the family fits together](product-family.md){ .md-button }
-
-## Who holds the allowance?
-
-A software assistant can buy a translation. A pocket display can buy an
-answer. Both can spend credits you give them while you keep control of
-your account.
-
-[Explore Funded Agents, Funded Things and Prepaid Intelligence](funded-agents-and-things.md)
 
 ## Continuity without ambiguity
 

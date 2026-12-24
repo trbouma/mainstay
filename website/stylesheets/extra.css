@@ -35,41 +35,75 @@
 }
 
 .mainstay-hero {
-  min-height: min(68vh, 37rem);
   margin: 0 0 1.75rem;
-  padding: clamp(2rem, 3vw, 2.5rem) clamp(1.25rem, 5vw, 4rem);
+  padding: 1.5rem clamp(1rem, 4vw, 3rem);
   text-align: center;
   background: var(--mainstay-sky);
-  border-block: 1px solid color-mix(in srgb, var(--mainstay-blue) 22%, transparent);
+  border-bottom: 0.2rem solid var(--mainstay-amber);
 }
 
-.mainstay-hero h1 {
-  margin: 0 0 0.65rem;
+.mainstay-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  font-size: 1.6rem;
+  font-weight: 700;
   color: var(--mainstay-navy);
-  font-size: clamp(3rem, 6vw, 4.5rem);
-  line-height: 1;
-  letter-spacing: 0;
 }
 
 .mainstay-hero-mark {
-  width: clamp(6.5rem, 15vw, 8.5rem);
-  margin: 0 auto 1rem;
+  width: 2.8rem;
 }
 
-.mainstay-tagline {
-  max-width: 48rem;
-  margin: 0 auto 0.75rem;
-  color: var(--mainstay-navy);
-  font-size: 1.45rem;
+.mainstay-hero .mainstay-category {
+  margin: 0.65rem 0;
+  color: var(--md-primary-fg-color);
+  font-size: 0.78rem;
   font-weight: 700;
-  line-height: 1.35;
+  letter-spacing: 0.05em;
 }
 
-.mainstay-intro {
-  max-width: 46rem;
-  margin: 0 auto 1.35rem;
-  font-size: 1.02rem;
-  line-height: 1.55;
+.md-typeset .mainstay-hero h1 {
+  max-width: 19ch;
+  margin: 0 auto 0.85rem;
+  color: var(--mainstay-navy);
+  font-size: clamp(1.65rem, 4vw, 2.55rem);
+  font-weight: 700;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+.mainstay-hero .mainstay-intro {
+  max-width: 34rem;
+  margin: 0 auto 1.2rem;
+  font-size: 0.94rem;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.mainstay-hero > p:last-child {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0;
+}
+
+.spending-grid .mainstay-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+}
+
+.spending-grid .mainstay-card h3 {
+  margin: 0;
+  font-weight: 700;
+}
+
+.spending-grid .mainstay-card p:last-child {
+  margin: auto 0 0;
+  font-weight: 600;
 }
 
 .mainstay-home-image {
@@ -303,34 +337,10 @@
     grid-template-columns: 1fr;
   }
 
-  .mainstay-hero {
-    min-height: auto;
-    padding-block: 1.75rem;
-  }
-
-  .mainstay-hero-mark {
-    width: 5.5rem;
-    margin-bottom: 0.65rem;
-  }
-
-  .mainstay-hero h1 {
-    font-size: 2.5rem;
-  }
-
-  .mainstay-tagline {
-    font-size: 1.18rem;
-  }
-
-  .mainstay-intro {
-    margin-bottom: 1rem;
-    font-size: 0.96rem;
-    line-height: 1.5;
-  }
-
   .mainstay-hero .md-button {
     display: block;
     width: 100%;
-    margin: 0.65rem 0 0;
+    padding-inline: 0.35rem;
     text-align: center;
   }
 
