@@ -12,7 +12,7 @@ and validate credits, [Spurline](#spurline) to relay signed messages and
 [Safebox-Acorn](#acorn) to put a wallet in your application. You can use
 one component independently or have Mainstay coordinate a local deployment.
 
-OakGate, Clear402 and SmartThing demonstrate live payments. Taskwell explores a proposed agent workflow through a simulation.
+OakGate, Clear402 and SmartThing demonstrate live payments. Taskwell offers a public simulation and a private harness for funded assignments.
 
 | Example | What the application decides | What another team could build |
 | --- | --- | --- |
@@ -207,13 +207,14 @@ unused value as a fresh token.
 
 ## Taskwell
 
-**Give an agent an allowance. Let it get to work.**
+**Stop prompting. Start assigning.**
 
-Taskwell is a proposed harness for running software agents. It would
-save progress between steps and use the Clear402 client to buy answers.
-In the simulation, you decide whether to add a credit to finish a task.
+The private Taskwell app uses a prepaid allowance to buy answers through
+Clear402 and saves progress between steps. Try a simulated assignment
+online, or see how [Acorn Connect](acorn-connect.md) could let you keep
+finished reports in your existing Acorn.
 
-[Try Taskwell](https://trbouma.github.io/taskwell/) · [Read the design](https://trbouma.github.io/taskwell/001-funded-agent-harness-architecture/)
+[Try Taskwell](https://taskwell.safebox.dev/) · [Read the design](https://trbouma.github.io/taskwell/001-funded-agent-harness-architecture/)
 
 </article>
 

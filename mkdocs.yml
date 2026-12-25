@@ -48,6 +48,7 @@ nav:
       - Ecosystem Development Model: ecosystem-development-model.md
       - Continuity: continuity.md
       - Invariant Identity and Dynamic Resolution: invariant-identity-and-dynamic-resolution.md
+      - Acorn Connect: acorn-connect.md
       - Lockbox Appliance: lockbox.md
   - Policy Briefs:
       - Overview: policy-briefs/index.md

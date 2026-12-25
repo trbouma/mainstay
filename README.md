@@ -66,6 +66,7 @@ For the shared vocabulary of funded software, devices and AI services, see
 
 Design notes:
 
+- [Acorn Connect](docs/ACORN-CONNECT.md) · [Taskwell walkthrough](website/acorn-connect.md)
 - [Invariant Identity and Dynamic Resolution](docs/INVARIANT-IDENTITY-AND-DYNAMIC-RESOLUTION.md)
 - [Mainstay House Style and Family Audit](docs/MAINSTAY-HOUSE-STYLE.md)
 - [Product-Family Localization](docs/LOCALIZATION-DESIGN-NOTE.md)
