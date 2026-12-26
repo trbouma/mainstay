@@ -43,6 +43,16 @@ Local-first therefore means that a deployment can keep important capability and
 custody close to the people it serves. It does not mean local-only, anonymous,
 automatically lawful, or exempt from accountable governance.
 
+### Choosing when to delegate
+
+> Delegate complexity where necessary. Preserve privacy wherever possible.
+
+SmartThing can ask Clear to split an allowance. Clear sees both replacement
+tokens and could recognize their Mint Notes later. OakGate can accept the
+giveaway with a wallet-managed blind swap that keeps the next secrets
+private from Clear. See [Complexity and Privacy](COMPLEXITY-AND-PRIVACY.md)
+for the design questions and the limits of this protection.
+
 ## Privacy Roles
 
 Technical names do not determine legal roles. Before deployment, the parties
@@ -99,7 +109,7 @@ infrastructure operators, counterparties, or public networks.
 | Mainstay | Deployment lifecycle, local context, service wiring, recovery, and operator coordination | Installation identity, enabled services, scoped endpoints, health, configuration, deployment secrets, recovery material, local volume and backup context | Mainstay should coordinate privacy-relevant settings and evidence without becoming a general reader of user records or wallet state. |
 | Safebox Web | Human-facing workflows for Acorn keys, records, funds, sharing, and presentation | Encrypted session contents while in use, wallet public key, selected relay and mint, requested records, transaction inputs and results, claimed handles, provider-payment jobs, errors, and request metadata | Safebox Web must request only the state needed for the current workflow, explain consequential disclosures, and avoid treating an encrypted browser session as invisibility from the application process. |
 | Acorn | Portable key, wallet, proof, record, recovery, and protocol authority embedded in Safebox Web or another application | Plaintext keys, proofs, records, and recovery data while operating; encrypted relay state; configured endpoints; protocol results | Acorn owns portable cryptographic operations and minimizes application coupling. Its caller remains responsible for presentation, deployment, logging, consent, and lawful purpose. |
-| Clear | Mint mechanics, keysets, proof state, supply accounting, and operator or treasurer workflows | Mint requests, proof state, keyset and unit information, timing, network metadata, and operator records; possibly policy-linked transaction context | Clear validates and accounts for transferable units. It must not infer a person's acceptance, identity, or legal entitlement merely from possession of a proof or access to a route. |
+| Clear | Mint mechanics, keysets, proof state, supply accounting, and operator or treasurer workflows | Mint requests, proof state, keyset and unit information, timing, network metadata, and operator records. Assisted exchanges expose the replacement bearer proofs as well. The mint may also see policy-linked transaction context | Clear validates and accounts for transferable units. It must not infer a person's acceptance, identity, or legal entitlement merely from possession of a proof or access to a route. |
 | Grove | Opaque, content-addressed blob storage and retrieval | Ciphertext, content hash, size, upload and retrieval time, authorization material, network address, and access patterns | Encryption can hide attachment content from Grove, but not storage and traffic metadata. Grove policy determines availability, retention, physical deletion, logs, and backups. |
 | Spurline | Nostr event acceptance, retention, indexing, query, and delivery | Event envelopes, kinds, public authors where exposed, timestamps, sizes, subscriptions, network addresses, replication relationships, and encrypted payloads | Encrypted content does not conceal all event or traffic metadata. Spurline acceptance is not proof of purpose, consent, accuracy, recognition, or recipient acceptance. |
 | OpenETR | Signed evidence for exact Digital Artifacts and derived record state | Artifact digests, signed Anchor and control evidence, issuer or controller identifiers, event history, and public or restricted evidence selected by participants | A digest and evidence graph can be personal information or enable correlation. Verifiability must not be confused with permission to publish or disclose. OpenETR is adjacent to, not automatically part of, every Mainstay runtime. |

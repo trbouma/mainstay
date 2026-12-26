@@ -69,6 +69,10 @@ Clear402 sets the price, decides which credits it accepts and manages
 access to the model. The display needs a connection to the service.
 It has no model-provider API key of its own.
 
+What if the display gives a credit back to a visitor?
+[Follow the credit into OakGate](complexity-and-privacy.md) to see what
+the mint can learn at each step.
+
 [Read SmartThing 001 · Funded Things](https://smartthing.safebox.dev/milestone-001/)
 
 ## What happens when an agent runs out of credits?

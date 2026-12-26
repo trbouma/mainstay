@@ -64,6 +64,10 @@ with a prepaid allowance. Try the two-credit simulation or see how
 For the shared vocabulary of funded software, devices and AI services, see
 [Funded Agents, Funded Things and Prepaid Intelligence](website/funded-agents-and-things.md).
 
+**[Delegate complexity where necessary. Preserve privacy wherever possible.](docs/COMPLEXITY-AND-PRIVACY.md)**
+[Follow a credit from SmartThing to OakGate](website/complexity-and-privacy.md)
+to see how this principle guides the two products.
+
 Design notes:
 
 - [Acorn Connect](docs/ACORN-CONNECT.md) · [Taskwell walkthrough](website/acorn-connect.md)
