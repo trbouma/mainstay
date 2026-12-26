@@ -112,6 +112,8 @@ what was signed, which key signed it, whether it changed, and what follows under
 defined rulebook. The relevant community, institution, or relying party still
 decides whether to recognize that result and what effect it has.
 
+[See how QR codes, Bluetooth and NFC start a payment and how a seller confirms it](payment-transport-and-settlement.md).
+
 ## A local-first approach
 
 Mainstay starts with an ordinary need: people can use important records,

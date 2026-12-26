@@ -68,6 +68,10 @@ For the shared vocabulary of funded software, devices and AI services, see
 [Follow a credit from SmartThing to OakGate](website/complexity-and-privacy.md)
 to see how this principle guides the two products.
 
+**[Payment Transport Is Independent of Payment Settlement](docs/PAYMENT-TRANSPORT-AND-SETTLEMENT.md)**
+[Compare QR codes, Bluetooth and NFC](website/payment-transport-and-settlement.md)
+and see how the recipient confirms payment.
+
 Design notes:
 
 - [Acorn Connect](docs/ACORN-CONNECT.md) · [Taskwell walkthrough](website/acorn-connect.md)
