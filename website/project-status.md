@@ -20,6 +20,10 @@ is recoverable or that an external mint is available.
 
 ## Demonstrated separately
 
+- [Prepaid Intelligence in Action](prepaid-intelligence-in-action.md) records
+  live Clear402 purchases by a SmartThing display, Taskwell and a fork of
+  the Goose coding assistant.
+
 - OakGate provides managed Acorn access, payments, and record checks through
   the wallet and point of sale. It is not the default Mainstay client.
 - OpenQR resolves public references and helps people check artifacts.

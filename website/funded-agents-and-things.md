@@ -45,6 +45,10 @@ alone cannot ensure that an assistant makes a good purchase.
 
 ## What the ecosystem has demonstrated
 
+[Prepaid Intelligence in Action](prepaid-intelligence-in-action.md) follows
+three live trials, from a kitchen display buying news to a coding assistant
+building a playable game.
+
 ### Funded Agents
 
 In [Clear402’s two-credit trial](https://trbouma.github.io/clear402/milestone-006/),

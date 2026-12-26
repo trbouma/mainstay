@@ -56,6 +56,8 @@ A phone sent credits to a SmartThing pocket display over Bluetooth. Once funded,
 
 </div>
 
+**Prepaid Intelligence in Action** · [See how a display bought news, an assistant planned a business and Goose built a game for three credits.](prepaid-intelligence-in-action.md)
+
 ## What is digital value?
 
 Digital value can be a voucher for a meal, a community credit or an allowance
