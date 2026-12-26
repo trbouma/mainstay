@@ -9,6 +9,10 @@ AI services with Clear Brazil Inference Credits. Each client could carry
 spending power forward by keeping the change. The funder could walk away
 with their wallet and decide later whether to send more.
 
+[![Clear issues credits. OakGate funds SmartThing, Taskwell or Goose. Each client pays Clear402 for AI services and keeps any change.](../website/assets/prepaid-intelligence.svg)](../website/assets/prepaid-intelligence.svg)
+
+[Open the full-size diagram](../website/assets/prepaid-intelligence.svg)
+
 ## Three independent demonstrations
 
 | Client | Work delivered | Accounting | What the trial established |

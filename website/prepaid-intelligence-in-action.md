@@ -11,6 +11,10 @@ A developer gave a coding assistant ten credits and asked it to build
 Memory Match. By the end of the session, there was a game to play and seven credits
 left for the next idea.
 
+[![Clear issues credits. OakGate funds SmartThing, Taskwell or Goose. Each client pays Clear402 for AI services and keeps any change.](assets/prepaid-intelligence.svg)](assets/prepaid-intelligence.svg)
+
+[Open the full-size diagram](assets/prepaid-intelligence.svg)
+
 ## What did three credits buy?
 
 The developer used OakGate to load a prepaid token into a version of
