@@ -45,6 +45,10 @@ purchases a piece of work needed.
    into seven and explained the result. The developer controlled local
    commands and played the game in a browser.
 
+[![Goose started with 10 Inference Credits. Clear402 returned 9 after the file request, 8 after the game code and 7 after the explanation.](../website/assets/goose-memory-match.svg)](../website/assets/goose-memory-match.svg)
+
+[Open the full-size Memory Match diagram](../website/assets/goose-memory-match.svg)
+
 Clear402 recorded three settlements. Goose independently showed seven
 credits available. The loaded balance was the spending limit. A separate
 three-credit assignment cap and desktop integration remain future work.

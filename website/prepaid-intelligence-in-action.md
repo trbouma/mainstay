@@ -21,12 +21,12 @@ The developer used OakGate to load a prepaid token into a version of
 Goose that works with Clear402. The developer picked Mistral Small at one
 Inference Credit per answer and approved the actions on the Mac.
 
-| One assignment, three answers | Credits left |
-| --- | ---: |
-| Start with a token from OakGate | **10** |
-| Goose asks to create the game file | **9** |
-| The model supplies the code for all sixteen cards, the timer and the move counter | **8** |
-| Goose reports back after saving the game | **7** |
+[![Goose started with 10 Inference Credits. Clear402 returned 9 after the file request, 8 after the game code and 7 after the explanation.](assets/goose-memory-match.svg)](assets/goose-memory-match.svg)
+
+[Open the full-size Memory Match diagram](assets/goose-memory-match.svg)
+
+Goose used the change from each answer to pay for the next. After three
+answers, the game was ready and Goose still had seven credits.
 
 The developer opened the file in a browser and played. Playing again costs
 nothing. Asking Goose to add another level would draw on the seven credits
