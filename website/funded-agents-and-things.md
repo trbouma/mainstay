@@ -1,9 +1,9 @@
 ---
-title: Funded Agents, Funded Things and Prepaid Intelligence
-description: How software and devices can pay for AI services from an allowance while the person funding them keeps control of their account.
+title: Funded Agents, Funded Things, Credit Keys and Prepaid Intelligence
+description: Learn who holds a prepaid allowance, how a Credit Key carries value and what happens to the change after an AI purchase.
 ---
 
-# Funded Agents, Funded Things and Prepaid Intelligence
+# Funded Agents, Funded Things, Credit Keys and Prepaid Intelligence
 
 **An autonomous system can possess purchasing power without possessing authority over its funder’s account.**
 
@@ -11,21 +11,50 @@ Give a research assistant ten credits and it can buy translations. Give
 a pocket display the same credits and it can buy answers. In either case,
 the provider must accept those credits. You decide whether to send more.
 
-## Three terms, two questions
+## Four terms for one purchase
 
-The first two terms tell us **who holds the funds**. The third tells us
-**how someone buys an AI service**.
+A **Funded Agent** or **Funded Thing** can carry its allowance in a
+**Credit Key**. Buying AI services from that allowance is what we call
+**Prepaid Intelligence**.
 
 | Term | Meaning in Mainstay | Example |
 | --- | --- | --- |
 | **Funded Agents** | Software that holds and spends a finite allocation of value. | A research assistant buys one translation at a time from providers that accept its credits. |
 | **Funded Things** | Physical devices that hold and spend a finite allocation of value. | A pocket display buys a trivia fact and saves the change for its next request. |
+| **Credit Keys** | Bearer tokens that carry spendable value. Anyone holding one can spend it where those credits are accepted. | A coding assistant presents a ten-credit token and receives a new one worth nine credits after a one-credit purchase. |
 | **Prepaid Intelligence** | A way to buy AI services from an allowance funded in advance and replenished as needed. | A family buys a question box with its first 100 credits included and decides when to top it up. |
 
 These terms can overlap. A question box is a Funded Thing. Selling it
 with an allowance for answers is an example of Prepaid Intelligence.
 A Funded Agent could buy the same answers. Both could also spend their
 funds on other services, such as storage, wherever the credits are accepted.
+
+## What is a Credit Key?
+
+**An API Key grants access. A Credit Key carries value.**
+
+An API Key lets software make requests under an account or project.
+The provider tracks usage against that account, which may itself be prepaid.
+The software usually keeps using the same key.
+
+In Clear402, a Credit Key is a Cashu token. When Goose paid for its
+[first answer while building Memory Match](prepaid-intelligence-in-action.md#what-did-three-credits-buy),
+it handed over a Credit Key worth ten Inference Credits. Clear402 charged
+one and returned a new Credit Key worth nine. Goose saved the change
+for the next call. The original key was spent.
+
+An **Inference Credit** measures purchasing power. An **inference token**
+is a piece of text a model reads or writes. A provider can charge a fixed
+price per answer or set different rates for uncached input, cached input
+and output. The rate sheet tells you how much work the credits can buy.
+
+Goose can pay Clear402 with a Credit Key while Clear402 uses its own
+API Key to reach an upstream provider. Keep Credit Keys out of prompts
+and logs. A copy can be spent by whoever gets to it first.
+
+[Compare an API Key and a Credit Key in Clear402 025](https://trbouma.github.io/clear402/milestone-025/)
+
+[Why one Credit Key has two spellings](copying-a-credit-key.md)
 
 ## Who controls the next payment?
 
@@ -35,8 +64,7 @@ before the next charge.
 
 With **funded spending**, you transfer ten credits. If the assistant
 spends six, it still holds four. You can decline to send more, but you
-generally cannot recall a bearer token you already handed over. Anyone
-who obtains a copy could spend the remaining credits first.
+generally cannot recall a bearer token you already handed over.
 
 Both models can enforce a budget. The allowance bounds your exposure only
 if the recipient has no automatic refill or other access to your funds.

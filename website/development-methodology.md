@@ -110,6 +110,10 @@ When someone tries an unexpected use, we can revisit **Possibility** and
 test its **Feasibility** while the pilot continues.
 [See Cascade in action in the OakGate card pilot](cascade-in-action.md).
 
+A second pilot started with a familiar gesture. A long press in Signal
+could select only part of a Credit Key. [Follow that observation from a
+phone screen to a Cashu proposal](copying-a-credit-key.md).
+
 ## How Cascade complements Agile
 
 **Cascade responds to imagination and possibility. Agile responds to

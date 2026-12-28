@@ -7,6 +7,10 @@ description: How a tap that failed during OakGate’s gift card pilot led to two
 
 # Cascade in action
 
+Two everyday gestures took us back to earlier phases of Cascade. This
+page follows a tap on a gift card. [The Credit Key that wouldn’t copy](copying-a-credit-key.md)
+follows a long press in a messaging app.
+
 **What happens if we tap the card the other way around?**
 
 In the OakGate pilot, someone carrying a gift card could tap it against

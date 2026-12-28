@@ -62,7 +62,7 @@ with a prepaid allowance. Try the two-credit simulation or see how
 [SmartThing](https://smartthing.safebox.dev/) uses an allowance on a device.
 
 For the shared vocabulary of funded software, devices and AI services, see
-[Funded Agents, Funded Things and Prepaid Intelligence](website/funded-agents-and-things.md).
+[Funded Agents, Funded Things, Credit Keys and Prepaid Intelligence](website/funded-agents-and-things.md).
 
 [Prepaid Intelligence in Action](docs/PREPAID-INTELLIGENCE-IN-ACTION.md)
 records live purchases by SmartThing, Taskwell and Goose.
@@ -84,6 +84,7 @@ Design notes:
 - [Product-Family Localization](docs/LOCALIZATION-DESIGN-NOTE.md)
 - [Ecosystem Responsibility Boundaries and Iterative Development](docs/ECOSYSTEM-RESPONSIBILITY-BOUNDARIES-AND-ITERATION.md)
 - [Cascade Development Methodology](website/development-methodology.md)
+- [The Credit Key that wouldn’t copy](website/copying-a-credit-key.md) · [Interoperability checks](docs/CREDIT-KEY-INTEROPERABILITY.md)
 - [Wallet reliability across Mainstay](website/wallet-reliability.md)
 - [Ecosystem Development Model · The OakGate gift card example](website/ecosystem-development-model.md)
 - [White-Label Branding and Experience Profiles](docs/WHITE-LABEL-BRANDING-DESIGN-NOTE.md)
